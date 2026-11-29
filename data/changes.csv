@@ -1,0 +1,651 @@
+change_id,title,category,priority,plant,lead_department,created_at,submitted_at,approved_at,closed_at,status,required_approvals,data_classification
+EC-00001,Synthetic engineering change 00001,Supplier Substitution,Low,Atlas,Design Engineering,2026-10-31T04:00:00,2026-11-04T04:00:00,,,In Review,4,SYNTHETIC
+EC-00002,Synthetic engineering change 00002,Supplier Substitution,High,Atlas,Design Engineering,2026-06-21T09:00:00,2026-06-21T09:00:00,2026-07-05T13:00:00,2026-07-16T13:00:00,Closed,4,SYNTHETIC
+EC-00003,Synthetic engineering change 00003,Compliance Update,High,Summit,Program Management,2026-06-02T12:00:00,2026-06-05T12:00:00,2026-07-03T00:00:00,2026-07-13T00:00:00,Closed,3,SYNTHETIC
+EC-00004,Synthetic engineering change 00004,Compliance Update,Low,Summit,Supply Chain,2026-06-25T09:00:00,2026-07-01T09:00:00,,,Rejected,3,SYNTHETIC
+EC-00005,Synthetic engineering change 00005,Documentation,Medium,Orion,Design Engineering,2026-07-05T10:00:00,2026-07-08T10:00:00,2026-08-01T19:00:00,,Approved,3,SYNTHETIC
+EC-00006,Synthetic engineering change 00006,Design Revision,Critical,Orion,Configuration Management,2026-08-31T07:00:00,2026-09-05T07:00:00,2026-10-02T10:00:00,2026-10-20T10:00:00,Closed,4,SYNTHETIC
+EC-00007,Synthetic engineering change 00007,Design Revision,High,Summit,Configuration Management,2026-03-30T23:00:00,2026-04-01T23:00:00,2026-04-22T22:00:00,2026-05-05T22:00:00,Closed,4,SYNTHETIC
+EC-00008,Synthetic engineering change 00008,Supplier Substitution,Critical,Orion,Program Management,2025-10-18T05:00:00,2025-10-25T05:00:00,2025-11-18T23:00:00,2025-11-30T23:00:00,Closed,4,SYNTHETIC
+EC-00009,Synthetic engineering change 00009,Process Improvement,Medium,Atlas,Program Management,2026-05-01T11:00:00,2026-05-06T11:00:00,2026-06-01T08:00:00,2026-06-16T08:00:00,Closed,3,SYNTHETIC
+EC-00010,Synthetic engineering change 00010,Supplier Substitution,High,Summit,Quality,2026-09-06T02:00:00,2026-09-09T02:00:00,2026-09-23T23:00:00,2026-10-06T23:00:00,Closed,2,SYNTHETIC
+EC-00011,Synthetic engineering change 00011,Compliance Update,High,Summit,Program Management,2026-05-09T11:00:00,2026-05-09T11:00:00,2026-06-13T17:00:00,2026-06-23T17:00:00,Closed,4,SYNTHETIC
+EC-00012,Synthetic engineering change 00012,Compliance Update,Critical,Atlas,Quality,2026-04-25T09:00:00,2026-04-28T09:00:00,2026-05-18T06:00:00,2026-05-26T06:00:00,Closed,4,SYNTHETIC
+EC-00013,Synthetic engineering change 00013,Supplier Substitution,Low,Orion,Supply Chain,2026-03-19T16:00:00,2026-03-24T16:00:00,,,Rejected,3,SYNTHETIC
+EC-00014,Synthetic engineering change 00014,Supplier Substitution,High,Summit,Program Management,2026-08-13T05:00:00,2026-08-20T05:00:00,2026-09-16T17:00:00,2026-09-25T17:00:00,Closed,3,SYNTHETIC
+EC-00015,Synthetic engineering change 00015,Process Improvement,Medium,Orion,Design Engineering,2025-10-17T23:00:00,2025-10-24T23:00:00,2025-11-18T23:00:00,2025-11-25T23:00:00,Closed,4,SYNTHETIC
+EC-00016,Synthetic engineering change 00016,Documentation,Medium,Orion,Design Engineering,2026-02-13T05:00:00,2026-02-19T05:00:00,2026-02-25T04:00:00,2026-03-10T04:00:00,Closed,2,SYNTHETIC
+EC-00017,Synthetic engineering change 00017,Compliance Update,Medium,Summit,Program Management,2025-10-25T04:00:00,2025-10-25T04:00:00,2025-11-08T22:00:00,2025-11-24T22:00:00,Closed,2,SYNTHETIC
+EC-00018,Synthetic engineering change 00018,Documentation,High,Orion,Configuration Management,2026-01-03T09:00:00,2026-01-05T09:00:00,2026-01-15T08:00:00,2026-01-28T08:00:00,Closed,2,SYNTHETIC
+EC-00019,Synthetic engineering change 00019,Documentation,Medium,Summit,Quality,2026-07-12T01:00:00,2026-07-17T01:00:00,2026-08-06T06:00:00,2026-08-22T06:00:00,Closed,3,SYNTHETIC
+EC-00020,Synthetic engineering change 00020,Documentation,Critical,Orion,Quality,2026-09-06T09:00:00,2026-09-12T09:00:00,2026-10-01T12:00:00,2026-10-14T12:00:00,Closed,4,SYNTHETIC
+EC-00021,Synthetic engineering change 00021,Design Revision,Low,Summit,Quality,2025-12-29T16:00:00,2026-01-06T16:00:00,2026-01-17T09:00:00,2026-01-21T09:00:00,Closed,2,SYNTHETIC
+EC-00022,Synthetic engineering change 00022,Supplier Substitution,Medium,Orion,Configuration Management,2026-02-13T10:00:00,2026-02-18T10:00:00,2026-02-25T17:00:00,,Approved,2,SYNTHETIC
+EC-00023,Synthetic engineering change 00023,Supplier Substitution,Medium,Atlas,Program Management,2026-05-15T08:00:00,2026-05-23T08:00:00,2026-06-16T04:00:00,2026-06-23T04:00:00,Closed,4,SYNTHETIC
+EC-00024,Synthetic engineering change 00024,Design Revision,High,Atlas,Design Engineering,2026-05-05T03:00:00,2026-05-11T03:00:00,2026-06-09T08:00:00,2026-06-10T08:00:00,Closed,4,SYNTHETIC
+EC-00025,Synthetic engineering change 00025,Process Improvement,Medium,Orion,Design Engineering,2026-10-16T14:00:00,2026-10-23T14:00:00,2026-11-07T22:00:00,2026-11-19T22:00:00,Closed,2,SYNTHETIC
+EC-00026,Synthetic engineering change 00026,Design Revision,Low,Atlas,Program Management,2026-05-23T04:00:00,2026-05-29T04:00:00,2026-06-23T04:00:00,2026-07-09T04:00:00,Closed,3,SYNTHETIC
+EC-00027,Synthetic engineering change 00027,Supplier Substitution,High,Summit,Quality,2026-04-01T04:00:00,2026-04-01T04:00:00,2026-04-20T20:00:00,2026-05-03T20:00:00,Closed,3,SYNTHETIC
+EC-00028,Synthetic engineering change 00028,Supplier Substitution,Low,Orion,Configuration Management,2026-06-23T11:00:00,2026-06-27T11:00:00,2026-07-05T00:00:00,2026-07-23T00:00:00,Closed,2,SYNTHETIC
+EC-00029,Synthetic engineering change 00029,Documentation,High,Orion,Supply Chain,2026-08-23T10:00:00,2026-08-31T10:00:00,2026-09-16T19:00:00,2026-09-24T19:00:00,Closed,3,SYNTHETIC
+EC-00030,Synthetic engineering change 00030,Compliance Update,Medium,Atlas,Supply Chain,2026-04-15T07:00:00,2026-04-20T07:00:00,2026-05-10T23:00:00,2026-05-28T23:00:00,Closed,4,SYNTHETIC
+EC-00031,Synthetic engineering change 00031,Supplier Substitution,Low,Summit,Program Management,2025-11-28T23:00:00,2025-11-29T23:00:00,2025-12-22T00:00:00,2026-01-04T00:00:00,Closed,3,SYNTHETIC
+EC-00032,Synthetic engineering change 00032,Documentation,Medium,Summit,Supply Chain,2026-09-17T10:00:00,2026-09-19T10:00:00,2026-10-06T05:00:00,,Approved,4,SYNTHETIC
+EC-00033,Synthetic engineering change 00033,Documentation,Low,Atlas,Configuration Management,2026-02-19T03:00:00,2026-02-27T03:00:00,2026-03-11T07:00:00,,Approved,2,SYNTHETIC
+EC-00034,Synthetic engineering change 00034,Compliance Update,Medium,Atlas,Quality,2026-01-05T16:00:00,2026-01-11T16:00:00,2026-02-05T16:00:00,2026-02-22T16:00:00,Closed,3,SYNTHETIC
+EC-00035,Synthetic engineering change 00035,Design Revision,High,Atlas,Supply Chain,2026-08-31T10:00:00,2026-09-04T10:00:00,,,Rejected,2,SYNTHETIC
+EC-00036,Synthetic engineering change 00036,Documentation,Critical,Summit,Program Management,2026-04-20T23:00:00,2026-04-20T23:00:00,2026-05-10T07:00:00,2026-05-28T07:00:00,Closed,4,SYNTHETIC
+EC-00037,Synthetic engineering change 00037,Compliance Update,Low,Atlas,Program Management,2026-08-27T23:00:00,2026-08-31T23:00:00,2026-10-04T00:00:00,2026-10-09T00:00:00,Closed,4,SYNTHETIC
+EC-00038,Synthetic engineering change 00038,Design Revision,Low,Summit,Manufacturing,2026-01-13T04:00:00,2026-01-17T04:00:00,2026-02-02T17:00:00,2026-02-15T17:00:00,Closed,2,SYNTHETIC
+EC-00039,Synthetic engineering change 00039,Compliance Update,High,Orion,Supply Chain,2025-11-10T12:00:00,2025-11-17T12:00:00,2025-11-23T14:00:00,,Approved,2,SYNTHETIC
+EC-00040,Synthetic engineering change 00040,Documentation,Medium,Orion,Configuration Management,2025-12-16T11:00:00,2025-12-16T11:00:00,2026-01-11T14:00:00,,Approved,3,SYNTHETIC
+EC-00041,Synthetic engineering change 00041,Design Revision,High,Atlas,Quality,2026-04-20T09:00:00,2026-04-23T09:00:00,2026-05-09T10:00:00,2026-05-23T10:00:00,Closed,2,SYNTHETIC
+EC-00042,Synthetic engineering change 00042,Documentation,Critical,Atlas,Quality,2026-02-16T07:00:00,2026-02-17T07:00:00,2026-03-09T16:00:00,2026-03-15T16:00:00,Closed,4,SYNTHETIC
+EC-00043,Synthetic engineering change 00043,Supplier Substitution,High,Summit,Quality,2026-08-05T08:00:00,2026-08-09T08:00:00,2026-08-17T10:00:00,2026-09-04T10:00:00,Closed,2,SYNTHETIC
+EC-00044,Synthetic engineering change 00044,Documentation,High,Summit,Manufacturing,2026-07-27T11:00:00,2026-07-29T11:00:00,2026-08-08T22:00:00,,Approved,3,SYNTHETIC
+EC-00045,Synthetic engineering change 00045,Compliance Update,Medium,Orion,Program Management,2026-03-17T11:00:00,2026-03-22T11:00:00,2026-04-07T03:00:00,2026-04-25T03:00:00,Closed,2,SYNTHETIC
+EC-00046,Synthetic engineering change 00046,Design Revision,Medium,Atlas,Design Engineering,2026-03-04T14:00:00,2026-03-08T14:00:00,2026-03-17T13:00:00,2026-03-30T13:00:00,Closed,2,SYNTHETIC
+EC-00047,Synthetic engineering change 00047,Compliance Update,High,Atlas,Design Engineering,2026-09-18T04:00:00,2026-09-20T04:00:00,2026-10-07T00:00:00,2026-10-17T00:00:00,Closed,2,SYNTHETIC
+EC-00048,Synthetic engineering change 00048,Design Revision,Medium,Atlas,Quality,2026-10-17T10:00:00,2026-10-19T10:00:00,2026-11-12T14:00:00,2026-11-16T14:00:00,Closed,4,SYNTHETIC
+EC-00049,Synthetic engineering change 00049,Process Improvement,High,Summit,Quality,2026-10-04T12:00:00,2026-10-05T12:00:00,2026-10-19T23:00:00,2026-10-29T23:00:00,Closed,2,SYNTHETIC
+EC-00050,Synthetic engineering change 00050,Compliance Update,Medium,Orion,Manufacturing,2026-03-04T04:00:00,2026-03-05T04:00:00,2026-03-31T16:00:00,,Approved,3,SYNTHETIC
+EC-00051,Synthetic engineering change 00051,Design Revision,Medium,Atlas,Design Engineering,2026-03-29T02:00:00,2026-03-31T02:00:00,2026-04-21T23:00:00,2026-05-07T23:00:00,Closed,4,SYNTHETIC
+EC-00052,Synthetic engineering change 00052,Design Revision,Medium,Orion,Program Management,2026-02-06T13:00:00,2026-02-08T13:00:00,,,In Review,4,SYNTHETIC
+EC-00053,Synthetic engineering change 00053,Compliance Update,Low,Orion,Program Management,2026-08-05T06:00:00,2026-08-07T06:00:00,2026-08-21T19:00:00,2026-09-08T19:00:00,Closed,2,SYNTHETIC
+EC-00054,Synthetic engineering change 00054,Compliance Update,Medium,Atlas,Supply Chain,2026-07-08T10:00:00,2026-07-09T10:00:00,2026-08-08T21:00:00,2026-08-15T21:00:00,Closed,4,SYNTHETIC
+EC-00055,Synthetic engineering change 00055,Compliance Update,Critical,Summit,Program Management,2025-12-18T12:00:00,2025-12-26T12:00:00,2026-01-26T11:00:00,2026-02-03T11:00:00,Closed,4,SYNTHETIC
+EC-00056,Synthetic engineering change 00056,Process Improvement,Medium,Orion,Program Management,2026-06-02T06:00:00,2026-06-10T06:00:00,2026-06-24T17:00:00,2026-07-09T17:00:00,Closed,2,SYNTHETIC
+EC-00057,Synthetic engineering change 00057,Design Revision,High,Orion,Configuration Management,2025-12-05T23:00:00,2025-12-05T23:00:00,2025-12-25T06:00:00,2025-12-30T06:00:00,Closed,3,SYNTHETIC
+EC-00058,Synthetic engineering change 00058,Documentation,Low,Summit,Supply Chain,2025-10-23T16:00:00,2025-10-31T16:00:00,2025-11-17T14:00:00,2025-12-01T14:00:00,Closed,4,SYNTHETIC
+EC-00059,Synthetic engineering change 00059,Design Revision,Critical,Summit,Program Management,2026-11-03T17:00:00,2026-11-11T17:00:00,,,In Review,4,SYNTHETIC
+EC-00060,Synthetic engineering change 00060,Design Revision,Medium,Orion,Configuration Management,2026-05-19T10:00:00,2026-05-22T10:00:00,2026-06-10T22:00:00,2026-06-17T22:00:00,Closed,2,SYNTHETIC
+EC-00061,Synthetic engineering change 00061,Design Revision,Medium,Atlas,Manufacturing,2026-01-26T13:00:00,2026-01-29T13:00:00,2026-03-17T21:00:00,2026-03-29T21:00:00,Closed,4,SYNTHETIC
+EC-00062,Synthetic engineering change 00062,Supplier Substitution,Medium,Summit,Design Engineering,2026-07-07T16:00:00,2026-07-07T16:00:00,,,In Review,3,SYNTHETIC
+EC-00063,Synthetic engineering change 00063,Compliance Update,Low,Atlas,Configuration Management,2025-10-22T06:00:00,2025-10-27T06:00:00,2025-11-10T18:00:00,2025-11-28T18:00:00,Closed,3,SYNTHETIC
+EC-00064,Synthetic engineering change 00064,Compliance Update,Medium,Orion,Program Management,2026-03-02T15:00:00,2026-03-05T15:00:00,2026-03-24T11:00:00,2026-03-29T11:00:00,Closed,3,SYNTHETIC
+EC-00065,Synthetic engineering change 00065,Process Improvement,Critical,Orion,Manufacturing,2026-08-02T04:00:00,2026-08-07T04:00:00,,,In Review,4,SYNTHETIC
+EC-00066,Synthetic engineering change 00066,Process Improvement,Medium,Summit,Supply Chain,2026-08-28T12:00:00,2026-09-05T12:00:00,2026-09-25T10:00:00,2026-10-08T10:00:00,Closed,4,SYNTHETIC
+EC-00067,Synthetic engineering change 00067,Process Improvement,Critical,Summit,Supply Chain,2026-03-27T11:00:00,2026-03-31T11:00:00,2026-04-19T05:00:00,,Approved,4,SYNTHETIC
+EC-00068,Synthetic engineering change 00068,Design Revision,High,Atlas,Program Management,2026-02-06T23:00:00,2026-02-10T23:00:00,2026-02-19T21:00:00,2026-02-24T21:00:00,Closed,2,SYNTHETIC
+EC-00069,Synthetic engineering change 00069,Documentation,Medium,Orion,Supply Chain,2025-10-20T03:00:00,2025-10-24T03:00:00,2025-10-31T11:00:00,,Approved,3,SYNTHETIC
+EC-00070,Synthetic engineering change 00070,Design Revision,High,Atlas,Supply Chain,2025-12-03T06:00:00,2025-12-10T06:00:00,2025-12-26T08:00:00,2026-01-02T08:00:00,Closed,3,SYNTHETIC
+EC-00071,Synthetic engineering change 00071,Supplier Substitution,Low,Summit,Manufacturing,2026-07-07T06:00:00,2026-07-07T06:00:00,2026-07-23T17:00:00,2026-07-29T17:00:00,Closed,2,SYNTHETIC
+EC-00072,Synthetic engineering change 00072,Design Revision,Medium,Summit,Configuration Management,2026-05-30T05:00:00,2026-06-02T05:00:00,2026-06-23T06:00:00,2026-06-29T06:00:00,Closed,4,SYNTHETIC
+EC-00073,Synthetic engineering change 00073,Design Revision,High,Orion,Configuration Management,2026-06-23T12:00:00,2026-06-26T12:00:00,2026-07-04T17:00:00,2026-07-12T17:00:00,Closed,2,SYNTHETIC
+EC-00074,Synthetic engineering change 00074,Process Improvement,Medium,Summit,Manufacturing,2026-03-22T07:00:00,2026-03-24T07:00:00,2026-04-14T00:00:00,2026-04-21T00:00:00,Closed,4,SYNTHETIC
+EC-00075,Synthetic engineering change 00075,Process Improvement,Medium,Orion,Supply Chain,2026-01-21T04:00:00,2026-01-26T04:00:00,2026-02-14T10:00:00,,Approved,3,SYNTHETIC
+EC-00076,Synthetic engineering change 00076,Compliance Update,Medium,Atlas,Quality,2025-11-02T16:00:00,2025-11-06T16:00:00,,,In Review,3,SYNTHETIC
+EC-00077,Synthetic engineering change 00077,Supplier Substitution,Medium,Summit,Quality,2026-06-04T01:00:00,2026-06-08T01:00:00,2026-06-16T21:00:00,2026-07-02T21:00:00,Closed,2,SYNTHETIC
+EC-00078,Synthetic engineering change 00078,Documentation,Medium,Summit,Manufacturing,2025-11-13T17:00:00,2025-11-21T17:00:00,2025-12-06T16:00:00,,Approved,3,SYNTHETIC
+EC-00079,Synthetic engineering change 00079,Documentation,Critical,Orion,Design Engineering,2025-11-14T00:00:00,2025-11-19T00:00:00,2025-12-17T19:00:00,2026-01-04T19:00:00,Closed,4,SYNTHETIC
+EC-00080,Synthetic engineering change 00080,Design Revision,Medium,Summit,Quality,2026-05-28T07:00:00,2026-05-31T07:00:00,,,Rejected,3,SYNTHETIC
+EC-00081,Synthetic engineering change 00081,Compliance Update,Low,Summit,Supply Chain,2026-11-07T12:00:00,2026-11-13T12:00:00,,,In Review,3,SYNTHETIC
+EC-00082,Synthetic engineering change 00082,Design Revision,High,Orion,Quality,2026-09-03T15:00:00,2026-09-10T15:00:00,2026-10-05T12:00:00,2026-10-12T12:00:00,Closed,4,SYNTHETIC
+EC-00083,Synthetic engineering change 00083,Supplier Substitution,High,Atlas,Configuration Management,2026-08-17T15:00:00,2026-08-19T15:00:00,,,Rejected,3,SYNTHETIC
+EC-00084,Synthetic engineering change 00084,Compliance Update,Medium,Atlas,Configuration Management,2025-11-04T12:00:00,2025-11-06T12:00:00,2025-12-05T15:00:00,2025-12-10T15:00:00,Closed,4,SYNTHETIC
+EC-00085,Synthetic engineering change 00085,Process Improvement,Medium,Orion,Manufacturing,2026-09-17T10:00:00,2026-09-18T10:00:00,,,Rejected,4,SYNTHETIC
+EC-00086,Synthetic engineering change 00086,Documentation,Medium,Atlas,Design Engineering,2025-11-22T16:00:00,2025-11-24T16:00:00,2025-12-06T17:00:00,2025-12-11T17:00:00,Closed,2,SYNTHETIC
+EC-00087,Synthetic engineering change 00087,Design Revision,Medium,Summit,Quality,2026-08-22T04:00:00,2026-08-27T04:00:00,2026-09-08T16:00:00,,Approved,3,SYNTHETIC
+EC-00088,Synthetic engineering change 00088,Documentation,Medium,Atlas,Configuration Management,2026-06-29T05:00:00,2026-07-05T05:00:00,2026-07-16T16:00:00,2026-07-28T16:00:00,Closed,2,SYNTHETIC
+EC-00089,Synthetic engineering change 00089,Supplier Substitution,Medium,Orion,Quality,2026-03-01T14:00:00,2026-03-05T14:00:00,2026-03-31T06:00:00,2026-04-09T06:00:00,Closed,4,SYNTHETIC
+EC-00090,Synthetic engineering change 00090,Supplier Substitution,Low,Atlas,Program Management,2026-03-12T17:00:00,2026-03-15T17:00:00,2026-04-08T02:00:00,2026-04-09T02:00:00,Closed,2,SYNTHETIC
+EC-00091,Synthetic engineering change 00091,Compliance Update,High,Orion,Configuration Management,2025-10-12T17:00:00,2025-10-12T17:00:00,,,Rejected,4,SYNTHETIC
+EC-00092,Synthetic engineering change 00092,Compliance Update,High,Atlas,Manufacturing,2026-04-30T23:00:00,2026-05-05T23:00:00,2026-06-11T13:00:00,2026-06-24T13:00:00,Closed,4,SYNTHETIC
+EC-00093,Synthetic engineering change 00093,Design Revision,High,Summit,Program Management,2026-10-12T05:00:00,2026-10-16T05:00:00,2026-11-11T07:00:00,2026-11-14T07:00:00,Closed,3,SYNTHETIC
+EC-00094,Synthetic engineering change 00094,Compliance Update,Medium,Orion,Program Management,2025-10-07T04:00:00,2025-10-12T04:00:00,2025-10-19T16:00:00,2025-10-30T16:00:00,Closed,2,SYNTHETIC
+EC-00095,Synthetic engineering change 00095,Compliance Update,Critical,Summit,Quality,2026-01-10T12:00:00,2026-01-11T12:00:00,2026-01-30T04:00:00,2026-02-01T04:00:00,Closed,4,SYNTHETIC
+EC-00096,Synthetic engineering change 00096,Supplier Substitution,Medium,Atlas,Design Engineering,2025-11-01T13:00:00,2025-11-06T13:00:00,2025-11-28T16:00:00,,Approved,2,SYNTHETIC
+EC-00097,Synthetic engineering change 00097,Compliance Update,High,Atlas,Configuration Management,2026-02-02T04:00:00,2026-02-09T04:00:00,2026-03-06T07:00:00,2026-03-24T07:00:00,Closed,2,SYNTHETIC
+EC-00098,Synthetic engineering change 00098,Supplier Substitution,Medium,Atlas,Manufacturing,2026-08-09T05:00:00,2026-08-14T05:00:00,2026-09-06T22:00:00,2026-09-16T22:00:00,Closed,3,SYNTHETIC
+EC-00099,Synthetic engineering change 00099,Design Revision,Medium,Orion,Manufacturing,2026-03-19T15:00:00,2026-03-21T15:00:00,2026-04-09T19:00:00,2026-04-15T19:00:00,Closed,4,SYNTHETIC
+EC-00100,Synthetic engineering change 00100,Supplier Substitution,Medium,Orion,Configuration Management,2025-12-19T13:00:00,2025-12-19T13:00:00,2026-01-07T10:00:00,2026-01-10T10:00:00,Closed,3,SYNTHETIC
+EC-00101,Synthetic engineering change 00101,Supplier Substitution,High,Orion,Configuration Management,2026-09-28T12:00:00,2026-09-28T12:00:00,2026-11-04T01:00:00,2026-11-12T01:00:00,Closed,4,SYNTHETIC
+EC-00102,Synthetic engineering change 00102,Design Revision,Medium,Orion,Program Management,2026-03-25T06:00:00,2026-03-28T06:00:00,2026-04-22T13:00:00,2026-05-05T13:00:00,Closed,3,SYNTHETIC
+EC-00103,Synthetic engineering change 00103,Documentation,Low,Atlas,Design Engineering,2026-01-14T03:00:00,2026-01-19T03:00:00,2026-02-21T15:00:00,2026-03-06T15:00:00,Closed,4,SYNTHETIC
+EC-00104,Synthetic engineering change 00104,Supplier Substitution,Medium,Summit,Supply Chain,2025-11-21T00:00:00,2025-11-23T00:00:00,2025-12-04T12:00:00,2025-12-15T12:00:00,Closed,2,SYNTHETIC
+EC-00105,Synthetic engineering change 00105,Supplier Substitution,Medium,Orion,Program Management,2026-04-23T17:00:00,2026-04-23T17:00:00,2026-05-24T14:00:00,2026-06-08T14:00:00,Closed,4,SYNTHETIC
+EC-00106,Synthetic engineering change 00106,Design Revision,Medium,Atlas,Quality,2026-07-27T23:00:00,2026-07-30T23:00:00,2026-08-14T22:00:00,2026-08-17T22:00:00,Closed,2,SYNTHETIC
+EC-00107,Synthetic engineering change 00107,Compliance Update,High,Summit,Supply Chain,2026-05-03T07:00:00,2026-05-11T07:00:00,,,In Review,2,SYNTHETIC
+EC-00108,Synthetic engineering change 00108,Documentation,High,Atlas,Manufacturing,2025-10-18T02:00:00,2025-10-19T02:00:00,2025-10-25T23:00:00,2025-11-11T23:00:00,Closed,2,SYNTHETIC
+EC-00109,Synthetic engineering change 00109,Compliance Update,Medium,Orion,Design Engineering,2026-01-18T17:00:00,2026-01-24T17:00:00,,,In Review,3,SYNTHETIC
+EC-00110,Synthetic engineering change 00110,Compliance Update,Medium,Summit,Supply Chain,2026-06-07T12:00:00,2026-06-13T12:00:00,2026-07-02T21:00:00,,Approved,4,SYNTHETIC
+EC-00111,Synthetic engineering change 00111,Documentation,High,Atlas,Program Management,2026-03-06T12:00:00,2026-03-06T12:00:00,2026-03-19T04:00:00,2026-04-04T04:00:00,Closed,2,SYNTHETIC
+EC-00112,Synthetic engineering change 00112,Supplier Substitution,Low,Orion,Manufacturing,2025-11-13T06:00:00,2025-11-18T06:00:00,2025-12-09T01:00:00,2025-12-20T01:00:00,Closed,3,SYNTHETIC
+EC-00113,Synthetic engineering change 00113,Design Revision,Medium,Atlas,Program Management,2026-04-10T02:00:00,2026-04-13T02:00:00,2026-04-30T18:00:00,2026-05-18T18:00:00,Closed,2,SYNTHETIC
+EC-00114,Synthetic engineering change 00114,Supplier Substitution,Medium,Orion,Manufacturing,2026-03-30T03:00:00,2026-03-30T03:00:00,2026-04-10T22:00:00,2026-04-14T22:00:00,Closed,2,SYNTHETIC
+EC-00115,Synthetic engineering change 00115,Compliance Update,High,Orion,Quality,2025-11-20T00:00:00,2025-11-22T00:00:00,2025-12-08T16:00:00,2025-12-23T16:00:00,Closed,3,SYNTHETIC
+EC-00116,Synthetic engineering change 00116,Supplier Substitution,Low,Orion,Quality,2026-11-07T00:00:00,2026-11-07T00:00:00,2026-11-25T04:00:00,,Approved,3,SYNTHETIC
+EC-00117,Synthetic engineering change 00117,Documentation,High,Orion,Design Engineering,2026-03-05T15:00:00,2026-03-09T15:00:00,2026-04-02T18:00:00,2026-04-18T18:00:00,Closed,3,SYNTHETIC
+EC-00118,Synthetic engineering change 00118,Documentation,Medium,Summit,Configuration Management,2026-02-16T01:00:00,2026-02-22T01:00:00,2026-03-13T23:00:00,2026-03-15T23:00:00,Closed,4,SYNTHETIC
+EC-00119,Synthetic engineering change 00119,Compliance Update,High,Summit,Manufacturing,2025-12-01T14:00:00,2025-12-04T14:00:00,,,In Review,3,SYNTHETIC
+EC-00120,Synthetic engineering change 00120,Supplier Substitution,Low,Orion,Quality,2026-11-06T08:00:00,2026-11-10T08:00:00,,,Rejected,3,SYNTHETIC
+EC-00121,Synthetic engineering change 00121,Supplier Substitution,High,Summit,Design Engineering,2025-10-05T17:00:00,2025-10-08T17:00:00,2025-11-03T19:00:00,2025-11-06T19:00:00,Closed,3,SYNTHETIC
+EC-00122,Synthetic engineering change 00122,Documentation,Medium,Orion,Design Engineering,2026-02-18T17:00:00,2026-02-24T17:00:00,2026-03-29T12:00:00,2026-04-08T12:00:00,Closed,4,SYNTHETIC
+EC-00123,Synthetic engineering change 00123,Compliance Update,Medium,Summit,Quality,2026-04-29T15:00:00,2026-05-05T15:00:00,2026-06-02T09:00:00,,Approved,4,SYNTHETIC
+EC-00124,Synthetic engineering change 00124,Process Improvement,High,Orion,Program Management,2026-10-20T04:00:00,2026-10-27T04:00:00,2026-11-14T06:00:00,2026-11-29T06:00:00,Closed,3,SYNTHETIC
+EC-00125,Synthetic engineering change 00125,Supplier Substitution,Low,Orion,Quality,2026-06-29T14:00:00,2026-07-03T14:00:00,2026-07-14T09:00:00,2026-07-29T09:00:00,Closed,3,SYNTHETIC
+EC-00126,Synthetic engineering change 00126,Design Revision,Low,Atlas,Manufacturing,2026-01-21T05:00:00,2026-01-27T05:00:00,2026-02-12T16:00:00,2026-02-20T16:00:00,Closed,3,SYNTHETIC
+EC-00127,Synthetic engineering change 00127,Compliance Update,High,Atlas,Quality,2026-06-26T09:00:00,2026-06-29T09:00:00,2026-07-24T14:00:00,2026-07-30T14:00:00,Closed,4,SYNTHETIC
+EC-00128,Synthetic engineering change 00128,Process Improvement,Medium,Orion,Program Management,2025-11-26T00:00:00,2025-12-03T00:00:00,,,In Review,4,SYNTHETIC
+EC-00129,Synthetic engineering change 00129,Supplier Substitution,Medium,Orion,Quality,2026-07-05T07:00:00,2026-07-09T07:00:00,2026-07-24T04:00:00,2026-07-30T04:00:00,Closed,2,SYNTHETIC
+EC-00130,Synthetic engineering change 00130,Design Revision,High,Orion,Configuration Management,2026-03-25T23:00:00,2026-03-25T23:00:00,2026-04-14T00:00:00,2026-04-18T00:00:00,Closed,2,SYNTHETIC
+EC-00131,Synthetic engineering change 00131,Supplier Substitution,High,Orion,Design Engineering,2026-08-19T10:00:00,2026-08-19T10:00:00,2026-09-19T04:00:00,2026-09-22T04:00:00,Closed,4,SYNTHETIC
+EC-00132,Synthetic engineering change 00132,Design Revision,Critical,Summit,Supply Chain,2026-01-22T05:00:00,2026-01-26T05:00:00,2026-02-15T01:00:00,2026-03-01T01:00:00,Closed,4,SYNTHETIC
+EC-00133,Synthetic engineering change 00133,Process Improvement,Low,Atlas,Program Management,2026-04-01T00:00:00,2026-04-03T00:00:00,,,In Review,4,SYNTHETIC
+EC-00134,Synthetic engineering change 00134,Process Improvement,Medium,Orion,Manufacturing,2026-04-14T05:00:00,2026-04-20T05:00:00,2026-05-11T01:00:00,2026-05-25T01:00:00,Closed,4,SYNTHETIC
+EC-00135,Synthetic engineering change 00135,Process Improvement,Medium,Orion,Manufacturing,2026-05-04T01:00:00,2026-05-11T01:00:00,,,In Review,3,SYNTHETIC
+EC-00136,Synthetic engineering change 00136,Design Revision,Medium,Orion,Manufacturing,2026-04-11T11:00:00,2026-04-13T11:00:00,2026-04-25T16:00:00,2026-05-03T16:00:00,Closed,2,SYNTHETIC
+EC-00137,Synthetic engineering change 00137,Process Improvement,High,Summit,Manufacturing,2026-11-06T12:00:00,2026-11-13T12:00:00,,,In Review,4,SYNTHETIC
+EC-00138,Synthetic engineering change 00138,Design Revision,Low,Summit,Configuration Management,2026-09-24T09:00:00,2026-09-25T09:00:00,,,In Review,3,SYNTHETIC
+EC-00139,Synthetic engineering change 00139,Compliance Update,Medium,Summit,Quality,2026-09-28T07:00:00,2026-10-04T07:00:00,2026-10-28T07:00:00,2026-11-15T07:00:00,Closed,4,SYNTHETIC
+EC-00140,Synthetic engineering change 00140,Supplier Substitution,Medium,Orion,Design Engineering,2025-12-16T12:00:00,2025-12-20T12:00:00,2026-01-01T12:00:00,2026-01-06T12:00:00,Closed,3,SYNTHETIC
+EC-00141,Synthetic engineering change 00141,Design Revision,Critical,Atlas,Design Engineering,2026-07-01T06:00:00,2026-07-02T06:00:00,2026-07-19T03:00:00,2026-08-01T03:00:00,Closed,4,SYNTHETIC
+EC-00142,Synthetic engineering change 00142,Compliance Update,High,Orion,Manufacturing,2026-01-21T04:00:00,2026-01-22T04:00:00,2026-02-02T13:00:00,2026-02-06T13:00:00,Closed,2,SYNTHETIC
+EC-00143,Synthetic engineering change 00143,Process Improvement,Medium,Summit,Quality,2025-12-12T05:00:00,2025-12-18T05:00:00,2025-12-28T18:00:00,,Approved,2,SYNTHETIC
+EC-00144,Synthetic engineering change 00144,Process Improvement,Medium,Orion,Program Management,2025-10-10T23:00:00,2025-10-17T23:00:00,2025-11-02T00:00:00,2025-11-06T00:00:00,Closed,2,SYNTHETIC
+EC-00145,Synthetic engineering change 00145,Documentation,Medium,Summit,Supply Chain,2026-01-24T15:00:00,2026-01-28T15:00:00,2026-02-05T10:00:00,,Approved,2,SYNTHETIC
+EC-00146,Synthetic engineering change 00146,Compliance Update,Medium,Orion,Configuration Management,2026-01-02T00:00:00,2026-01-04T00:00:00,,,Rejected,2,SYNTHETIC
+EC-00147,Synthetic engineering change 00147,Documentation,Critical,Orion,Manufacturing,2026-04-11T02:00:00,2026-04-14T02:00:00,2026-05-07T09:00:00,2026-05-12T09:00:00,Closed,4,SYNTHETIC
+EC-00148,Synthetic engineering change 00148,Design Revision,High,Atlas,Quality,2026-01-19T04:00:00,2026-01-26T04:00:00,2026-02-04T15:00:00,2026-02-20T15:00:00,Closed,2,SYNTHETIC
+EC-00149,Synthetic engineering change 00149,Documentation,Low,Atlas,Configuration Management,2026-09-19T17:00:00,2026-09-26T17:00:00,2026-10-24T17:00:00,2026-11-04T17:00:00,Closed,4,SYNTHETIC
+EC-00150,Synthetic engineering change 00150,Compliance Update,Critical,Atlas,Program Management,2025-12-15T10:00:00,2025-12-20T10:00:00,,,Rejected,4,SYNTHETIC
+EC-00151,Synthetic engineering change 00151,Compliance Update,Medium,Atlas,Design Engineering,2026-07-14T10:00:00,2026-07-21T10:00:00,2026-08-04T09:00:00,2026-08-11T09:00:00,Closed,2,SYNTHETIC
+EC-00152,Synthetic engineering change 00152,Compliance Update,High,Orion,Supply Chain,2026-02-24T13:00:00,2026-02-27T13:00:00,,,Rejected,3,SYNTHETIC
+EC-00153,Synthetic engineering change 00153,Design Revision,High,Atlas,Program Management,2026-07-03T06:00:00,2026-07-08T06:00:00,2026-08-03T04:00:00,2026-08-14T04:00:00,Closed,3,SYNTHETIC
+EC-00154,Synthetic engineering change 00154,Supplier Substitution,Medium,Atlas,Design Engineering,2026-11-03T06:00:00,2026-11-11T06:00:00,,,In Review,3,SYNTHETIC
+EC-00155,Synthetic engineering change 00155,Process Improvement,High,Orion,Manufacturing,2026-09-21T04:00:00,2026-09-25T04:00:00,2026-10-01T12:00:00,2026-10-13T12:00:00,Closed,2,SYNTHETIC
+EC-00156,Synthetic engineering change 00156,Supplier Substitution,Medium,Orion,Manufacturing,2025-11-25T13:00:00,2025-11-30T13:00:00,2025-12-09T12:00:00,2025-12-16T12:00:00,Closed,2,SYNTHETIC
+EC-00157,Synthetic engineering change 00157,Compliance Update,Medium,Orion,Quality,2026-11-05T12:00:00,2026-11-07T12:00:00,2026-11-22T22:00:00,2026-11-28T22:00:00,Closed,3,SYNTHETIC
+EC-00158,Synthetic engineering change 00158,Documentation,Medium,Atlas,Program Management,2025-11-01T15:00:00,2025-11-05T15:00:00,2025-12-02T17:00:00,2025-12-05T17:00:00,Closed,3,SYNTHETIC
+EC-00159,Synthetic engineering change 00159,Supplier Substitution,Low,Atlas,Manufacturing,2026-01-16T07:00:00,2026-01-21T07:00:00,2026-02-12T04:00:00,2026-02-27T04:00:00,Closed,3,SYNTHETIC
+EC-00160,Synthetic engineering change 00160,Documentation,High,Orion,Manufacturing,2026-09-26T23:00:00,2026-10-04T23:00:00,2026-10-30T10:00:00,2026-11-16T10:00:00,Closed,4,SYNTHETIC
+EC-00161,Synthetic engineering change 00161,Supplier Substitution,Medium,Orion,Configuration Management,2026-02-18T00:00:00,2026-02-21T00:00:00,2026-03-05T06:00:00,2026-03-09T06:00:00,Closed,2,SYNTHETIC
+EC-00162,Synthetic engineering change 00162,Supplier Substitution,Medium,Atlas,Quality,2025-12-08T03:00:00,2025-12-14T03:00:00,2025-12-23T07:00:00,2026-01-09T07:00:00,Closed,2,SYNTHETIC
+EC-00163,Synthetic engineering change 00163,Supplier Substitution,Medium,Atlas,Supply Chain,2026-03-25T02:00:00,2026-03-27T02:00:00,2026-04-11T21:00:00,2026-04-12T21:00:00,Closed,4,SYNTHETIC
+EC-00164,Synthetic engineering change 00164,Supplier Substitution,Medium,Atlas,Manufacturing,2025-11-09T11:00:00,2025-11-11T11:00:00,2025-11-24T22:00:00,2025-12-04T22:00:00,Closed,2,SYNTHETIC
+EC-00165,Synthetic engineering change 00165,Documentation,Low,Orion,Manufacturing,2026-04-10T09:00:00,2026-04-17T09:00:00,2026-04-28T22:00:00,2026-05-16T22:00:00,Closed,2,SYNTHETIC
+EC-00166,Synthetic engineering change 00166,Design Revision,Critical,Atlas,Quality,2025-12-11T16:00:00,2025-12-13T16:00:00,2026-01-02T08:00:00,2026-01-17T08:00:00,Closed,4,SYNTHETIC
+EC-00167,Synthetic engineering change 00167,Process Improvement,Critical,Orion,Program Management,2026-04-08T06:00:00,2026-04-08T06:00:00,2026-04-23T19:00:00,2026-05-08T19:00:00,Closed,4,SYNTHETIC
+EC-00168,Synthetic engineering change 00168,Design Revision,Low,Orion,Design Engineering,2026-06-19T08:00:00,2026-06-27T08:00:00,,,In Review,3,SYNTHETIC
+EC-00169,Synthetic engineering change 00169,Design Revision,High,Summit,Quality,2026-03-16T09:00:00,2026-03-23T09:00:00,2026-04-25T03:00:00,2026-05-13T03:00:00,Closed,4,SYNTHETIC
+EC-00170,Synthetic engineering change 00170,Design Revision,Critical,Atlas,Design Engineering,2026-03-17T10:00:00,2026-03-19T10:00:00,,,In Review,4,SYNTHETIC
+EC-00171,Synthetic engineering change 00171,Supplier Substitution,Medium,Orion,Program Management,2026-05-11T02:00:00,2026-05-14T02:00:00,,,In Review,4,SYNTHETIC
+EC-00172,Synthetic engineering change 00172,Compliance Update,Medium,Summit,Manufacturing,2026-01-22T00:00:00,2026-01-29T00:00:00,2026-02-12T00:00:00,2026-02-13T00:00:00,Closed,2,SYNTHETIC
+EC-00173,Synthetic engineering change 00173,Process Improvement,Medium,Orion,Design Engineering,2026-01-07T09:00:00,2026-01-08T09:00:00,2026-01-19T14:00:00,2026-02-04T14:00:00,Closed,2,SYNTHETIC
+EC-00174,Synthetic engineering change 00174,Process Improvement,Medium,Summit,Design Engineering,2026-04-05T17:00:00,2026-04-13T17:00:00,2026-05-03T22:00:00,2026-05-20T22:00:00,Closed,3,SYNTHETIC
+EC-00175,Synthetic engineering change 00175,Compliance Update,High,Orion,Configuration Management,2026-10-09T10:00:00,2026-10-14T10:00:00,2026-11-27T19:00:00,,Approved,4,SYNTHETIC
+EC-00176,Synthetic engineering change 00176,Compliance Update,Medium,Atlas,Design Engineering,2026-08-29T05:00:00,2026-09-02T05:00:00,2026-09-23T01:00:00,2026-09-29T01:00:00,Closed,2,SYNTHETIC
+EC-00177,Synthetic engineering change 00177,Supplier Substitution,Medium,Summit,Manufacturing,2026-04-27T15:00:00,2026-05-03T15:00:00,2026-05-22T09:00:00,2026-06-05T09:00:00,Closed,3,SYNTHETIC
+EC-00178,Synthetic engineering change 00178,Process Improvement,Medium,Summit,Supply Chain,2026-04-15T14:00:00,2026-04-22T14:00:00,2026-05-04T10:00:00,2026-05-17T10:00:00,Closed,2,SYNTHETIC
+EC-00179,Synthetic engineering change 00179,Design Revision,Critical,Orion,Configuration Management,2026-09-24T06:00:00,2026-09-30T06:00:00,2026-10-18T12:00:00,2026-11-03T12:00:00,Closed,4,SYNTHETIC
+EC-00180,Synthetic engineering change 00180,Documentation,High,Atlas,Manufacturing,2026-08-11T10:00:00,2026-08-19T10:00:00,2026-09-10T22:00:00,2026-09-14T22:00:00,Closed,4,SYNTHETIC
+EC-00181,Synthetic engineering change 00181,Compliance Update,Medium,Orion,Quality,2026-08-16T12:00:00,2026-08-24T12:00:00,2026-09-07T05:00:00,2026-09-23T05:00:00,Closed,2,SYNTHETIC
+EC-00182,Synthetic engineering change 00182,Supplier Substitution,High,Summit,Manufacturing,2026-10-15T03:00:00,2026-10-15T03:00:00,2026-10-27T06:00:00,2026-10-30T06:00:00,Closed,2,SYNTHETIC
+EC-00183,Synthetic engineering change 00183,Design Revision,Critical,Summit,Configuration Management,2026-03-20T02:00:00,2026-03-28T02:00:00,2026-04-15T09:00:00,2026-04-22T09:00:00,Closed,4,SYNTHETIC
+EC-00184,Synthetic engineering change 00184,Documentation,Critical,Summit,Program Management,2025-10-14T13:00:00,2025-10-21T13:00:00,2025-11-24T07:00:00,2025-11-29T07:00:00,Closed,4,SYNTHETIC
+EC-00185,Synthetic engineering change 00185,Design Revision,High,Orion,Configuration Management,2026-01-12T07:00:00,2026-01-20T07:00:00,2026-02-28T07:00:00,2026-03-13T07:00:00,Closed,4,SYNTHETIC
+EC-00186,Synthetic engineering change 00186,Supplier Substitution,Medium,Summit,Design Engineering,2025-11-11T11:00:00,2025-11-12T11:00:00,2025-11-18T10:00:00,2025-12-03T10:00:00,Closed,2,SYNTHETIC
+EC-00187,Synthetic engineering change 00187,Supplier Substitution,Medium,Atlas,Manufacturing,2026-03-05T06:00:00,2026-03-06T06:00:00,2026-03-19T06:00:00,2026-03-29T06:00:00,Closed,2,SYNTHETIC
+EC-00188,Synthetic engineering change 00188,Compliance Update,Medium,Atlas,Manufacturing,2026-11-05T17:00:00,2026-11-05T17:00:00,2026-11-16T14:00:00,2026-11-20T14:00:00,Closed,2,SYNTHETIC
+EC-00189,Synthetic engineering change 00189,Design Revision,Medium,Atlas,Program Management,2025-12-02T10:00:00,2025-12-03T10:00:00,2026-01-12T19:00:00,2026-01-17T19:00:00,Closed,4,SYNTHETIC
+EC-00190,Synthetic engineering change 00190,Supplier Substitution,High,Atlas,Quality,2025-12-15T16:00:00,2025-12-15T16:00:00,,,Rejected,3,SYNTHETIC
+EC-00191,Synthetic engineering change 00191,Supplier Substitution,Critical,Atlas,Design Engineering,2026-10-24T17:00:00,2026-10-26T17:00:00,,,In Review,4,SYNTHETIC
+EC-00192,Synthetic engineering change 00192,Design Revision,Low,Atlas,Design Engineering,2025-12-23T13:00:00,2025-12-25T13:00:00,2026-01-21T14:00:00,2026-02-06T14:00:00,Closed,4,SYNTHETIC
+EC-00193,Synthetic engineering change 00193,Process Improvement,High,Summit,Supply Chain,2026-01-04T15:00:00,2026-01-08T15:00:00,2026-01-27T07:00:00,2026-02-03T07:00:00,Closed,3,SYNTHETIC
+EC-00194,Synthetic engineering change 00194,Design Revision,Medium,Atlas,Configuration Management,2026-05-11T11:00:00,2026-05-16T11:00:00,2026-06-03T19:00:00,2026-06-16T19:00:00,Closed,4,SYNTHETIC
+EC-00195,Synthetic engineering change 00195,Supplier Substitution,High,Summit,Configuration Management,2026-09-07T10:00:00,2026-09-14T10:00:00,2026-10-06T19:00:00,2026-10-14T19:00:00,Closed,3,SYNTHETIC
+EC-00196,Synthetic engineering change 00196,Supplier Substitution,High,Atlas,Quality,2026-10-12T06:00:00,2026-10-12T06:00:00,2026-11-07T14:00:00,,Approved,4,SYNTHETIC
+EC-00197,Synthetic engineering change 00197,Design Revision,High,Summit,Design Engineering,2026-10-29T15:00:00,2026-10-31T15:00:00,,,In Review,4,SYNTHETIC
+EC-00198,Synthetic engineering change 00198,Compliance Update,Medium,Summit,Program Management,2026-08-23T02:00:00,2026-08-28T02:00:00,,,In Review,4,SYNTHETIC
+EC-00199,Synthetic engineering change 00199,Documentation,Medium,Atlas,Configuration Management,2026-06-24T06:00:00,2026-07-01T06:00:00,2026-07-25T22:00:00,2026-08-11T22:00:00,Closed,3,SYNTHETIC
+EC-00200,Synthetic engineering change 00200,Process Improvement,Medium,Summit,Quality,2026-04-17T03:00:00,2026-04-21T03:00:00,2026-05-21T18:00:00,2026-05-24T18:00:00,Closed,4,SYNTHETIC
+EC-00201,Synthetic engineering change 00201,Process Improvement,Medium,Summit,Manufacturing,2026-10-27T00:00:00,2026-11-04T00:00:00,,,In Review,4,SYNTHETIC
+EC-00202,Synthetic engineering change 00202,Process Improvement,High,Summit,Supply Chain,2026-10-05T16:00:00,2026-10-12T16:00:00,,,Rejected,2,SYNTHETIC
+EC-00203,Synthetic engineering change 00203,Compliance Update,Medium,Atlas,Manufacturing,2026-11-10T13:00:00,2026-11-18T13:00:00,2026-11-29T15:00:00,,Approved,2,SYNTHETIC
+EC-00204,Synthetic engineering change 00204,Design Revision,Medium,Orion,Design Engineering,2026-10-10T02:00:00,2026-10-15T02:00:00,2026-11-04T05:00:00,2026-11-08T05:00:00,Closed,4,SYNTHETIC
+EC-00205,Synthetic engineering change 00205,Design Revision,High,Atlas,Supply Chain,2026-05-06T05:00:00,2026-05-12T05:00:00,2026-05-20T09:00:00,2026-05-27T09:00:00,Closed,2,SYNTHETIC
+EC-00206,Synthetic engineering change 00206,Design Revision,Medium,Orion,Program Management,2026-06-21T11:00:00,2026-06-28T11:00:00,,,In Review,3,SYNTHETIC
+EC-00207,Synthetic engineering change 00207,Documentation,Low,Orion,Manufacturing,2026-06-04T17:00:00,2026-06-10T17:00:00,2026-07-14T22:00:00,2026-07-19T22:00:00,Closed,4,SYNTHETIC
+EC-00208,Synthetic engineering change 00208,Process Improvement,High,Orion,Design Engineering,2025-10-06T11:00:00,2025-10-11T11:00:00,2025-10-18T15:00:00,2025-11-01T15:00:00,Closed,3,SYNTHETIC
+EC-00209,Synthetic engineering change 00209,Design Revision,High,Orion,Quality,2025-11-29T01:00:00,2025-12-03T01:00:00,2025-12-17T00:00:00,2025-12-30T00:00:00,Closed,2,SYNTHETIC
+EC-00210,Synthetic engineering change 00210,Design Revision,Medium,Summit,Supply Chain,2026-06-09T15:00:00,2026-06-10T15:00:00,,,In Review,3,SYNTHETIC
+EC-00211,Synthetic engineering change 00211,Process Improvement,High,Orion,Design Engineering,2026-02-12T01:00:00,2026-02-17T01:00:00,2026-03-16T17:00:00,2026-03-30T17:00:00,Closed,4,SYNTHETIC
+EC-00212,Synthetic engineering change 00212,Process Improvement,High,Orion,Manufacturing,2025-12-06T16:00:00,2025-12-12T16:00:00,2025-12-17T02:00:00,2025-12-25T02:00:00,Closed,2,SYNTHETIC
+EC-00213,Synthetic engineering change 00213,Design Revision,Medium,Summit,Design Engineering,2026-04-13T16:00:00,2026-04-16T16:00:00,2026-05-03T22:00:00,2026-05-12T22:00:00,Closed,3,SYNTHETIC
+EC-00214,Synthetic engineering change 00214,Documentation,Medium,Atlas,Configuration Management,2026-10-25T06:00:00,2026-10-26T06:00:00,,,Rejected,2,SYNTHETIC
+EC-00215,Synthetic engineering change 00215,Compliance Update,Critical,Summit,Program Management,2025-12-29T07:00:00,2025-12-30T07:00:00,2026-01-21T14:00:00,2026-01-27T14:00:00,Closed,4,SYNTHETIC
+EC-00216,Synthetic engineering change 00216,Process Improvement,Medium,Orion,Manufacturing,2026-02-15T12:00:00,2026-02-16T12:00:00,2026-03-14T21:00:00,2026-03-22T21:00:00,Closed,4,SYNTHETIC
+EC-00217,Synthetic engineering change 00217,Process Improvement,Medium,Summit,Program Management,2026-10-29T04:00:00,2026-11-01T04:00:00,,,In Review,4,SYNTHETIC
+EC-00218,Synthetic engineering change 00218,Process Improvement,Medium,Summit,Quality,2026-08-07T04:00:00,2026-08-12T04:00:00,2026-08-31T18:00:00,2026-09-10T18:00:00,Closed,3,SYNTHETIC
+EC-00219,Synthetic engineering change 00219,Documentation,Medium,Orion,Program Management,2025-12-03T10:00:00,2025-12-03T10:00:00,2026-01-04T20:00:00,2026-01-05T20:00:00,Closed,4,SYNTHETIC
+EC-00220,Synthetic engineering change 00220,Process Improvement,High,Orion,Program Management,2025-10-12T03:00:00,2025-10-14T03:00:00,2025-10-22T02:00:00,2025-10-23T02:00:00,Closed,2,SYNTHETIC
+EC-00221,Synthetic engineering change 00221,Design Revision,Medium,Atlas,Supply Chain,2025-11-30T07:00:00,2025-11-30T07:00:00,,,Rejected,4,SYNTHETIC
+EC-00222,Synthetic engineering change 00222,Compliance Update,Medium,Atlas,Design Engineering,2025-11-21T10:00:00,2025-11-29T10:00:00,2025-12-16T10:00:00,2025-12-19T10:00:00,Closed,2,SYNTHETIC
+EC-00223,Synthetic engineering change 00223,Supplier Substitution,Low,Orion,Program Management,2026-03-20T14:00:00,2026-03-24T14:00:00,2026-04-27T18:00:00,2026-05-13T18:00:00,Closed,4,SYNTHETIC
+EC-00224,Synthetic engineering change 00224,Process Improvement,Low,Atlas,Configuration Management,2026-10-09T10:00:00,2026-10-12T10:00:00,2026-11-03T06:00:00,2026-11-10T06:00:00,Closed,3,SYNTHETIC
+EC-00225,Synthetic engineering change 00225,Process Improvement,Medium,Orion,Supply Chain,2026-01-28T10:00:00,2026-02-03T10:00:00,2026-02-23T23:00:00,2026-03-01T23:00:00,Closed,4,SYNTHETIC
+EC-00226,Synthetic engineering change 00226,Supplier Substitution,High,Atlas,Design Engineering,2026-01-16T02:00:00,2026-01-21T02:00:00,,,In Review,4,SYNTHETIC
+EC-00227,Synthetic engineering change 00227,Design Revision,Medium,Atlas,Quality,2026-01-08T02:00:00,2026-01-09T02:00:00,2026-01-31T17:00:00,2026-02-05T17:00:00,Closed,4,SYNTHETIC
+EC-00228,Synthetic engineering change 00228,Compliance Update,High,Orion,Design Engineering,2026-01-07T09:00:00,2026-01-15T09:00:00,2026-02-10T00:00:00,2026-02-28T00:00:00,Closed,2,SYNTHETIC
+EC-00229,Synthetic engineering change 00229,Design Revision,Medium,Atlas,Program Management,2026-09-04T00:00:00,2026-09-05T00:00:00,2026-09-18T10:00:00,2026-09-29T10:00:00,Closed,3,SYNTHETIC
+EC-00230,Synthetic engineering change 00230,Design Revision,Critical,Atlas,Program Management,2025-11-07T12:00:00,2025-11-11T12:00:00,2025-12-01T15:00:00,,Approved,4,SYNTHETIC
+EC-00231,Synthetic engineering change 00231,Process Improvement,High,Orion,Configuration Management,2026-07-06T15:00:00,2026-07-08T15:00:00,,,Rejected,2,SYNTHETIC
+EC-00232,Synthetic engineering change 00232,Compliance Update,Medium,Summit,Quality,2026-10-09T01:00:00,2026-10-13T01:00:00,2026-10-31T05:00:00,2026-11-16T05:00:00,Closed,4,SYNTHETIC
+EC-00233,Synthetic engineering change 00233,Design Revision,High,Orion,Configuration Management,2026-09-24T02:00:00,2026-10-01T02:00:00,,,Rejected,3,SYNTHETIC
+EC-00234,Synthetic engineering change 00234,Supplier Substitution,Low,Atlas,Design Engineering,2026-06-14T10:00:00,2026-06-18T10:00:00,,,In Review,4,SYNTHETIC
+EC-00235,Synthetic engineering change 00235,Documentation,Medium,Atlas,Supply Chain,2026-05-13T08:00:00,2026-05-13T08:00:00,2026-05-24T09:00:00,2026-06-09T09:00:00,Closed,2,SYNTHETIC
+EC-00236,Synthetic engineering change 00236,Documentation,Medium,Summit,Configuration Management,2025-11-19T16:00:00,2025-11-22T16:00:00,2025-12-23T13:00:00,2026-01-08T13:00:00,Closed,4,SYNTHETIC
+EC-00237,Synthetic engineering change 00237,Documentation,Medium,Atlas,Manufacturing,2026-10-09T11:00:00,2026-10-13T11:00:00,2026-11-03T07:00:00,2026-11-09T07:00:00,Closed,3,SYNTHETIC
+EC-00238,Synthetic engineering change 00238,Design Revision,High,Atlas,Design Engineering,2026-05-08T14:00:00,2026-05-12T14:00:00,2026-06-08T18:00:00,2026-06-16T18:00:00,Closed,4,SYNTHETIC
+EC-00239,Synthetic engineering change 00239,Documentation,Medium,Orion,Program Management,2026-11-06T00:00:00,2026-11-11T00:00:00,,,In Review,4,SYNTHETIC
+EC-00240,Synthetic engineering change 00240,Design Revision,Low,Summit,Configuration Management,2025-12-07T23:00:00,2025-12-12T23:00:00,2026-01-17T19:00:00,2026-01-29T19:00:00,Closed,3,SYNTHETIC
+EC-00241,Synthetic engineering change 00241,Process Improvement,High,Atlas,Program Management,2025-10-14T00:00:00,2025-10-15T00:00:00,2025-11-23T14:00:00,,Approved,4,SYNTHETIC
+EC-00242,Synthetic engineering change 00242,Documentation,Medium,Atlas,Program Management,2026-08-06T03:00:00,2026-08-10T03:00:00,2026-09-06T18:00:00,,Approved,2,SYNTHETIC
+EC-00243,Synthetic engineering change 00243,Design Revision,Medium,Summit,Manufacturing,2026-11-01T00:00:00,2026-11-05T00:00:00,2026-11-26T06:00:00,,Approved,2,SYNTHETIC
+EC-00244,Synthetic engineering change 00244,Supplier Substitution,Medium,Summit,Supply Chain,2026-08-25T23:00:00,2026-09-02T23:00:00,2026-09-22T04:00:00,2026-10-02T04:00:00,Closed,3,SYNTHETIC
+EC-00245,Synthetic engineering change 00245,Supplier Substitution,Medium,Atlas,Design Engineering,2026-10-01T06:00:00,2026-10-07T06:00:00,2026-10-18T22:00:00,,Approved,2,SYNTHETIC
+EC-00246,Synthetic engineering change 00246,Supplier Substitution,Medium,Atlas,Quality,2025-11-11T02:00:00,2025-11-15T02:00:00,2025-11-27T14:00:00,2025-12-04T14:00:00,Closed,2,SYNTHETIC
+EC-00247,Synthetic engineering change 00247,Process Improvement,Medium,Orion,Program Management,2026-07-26T06:00:00,2026-08-02T06:00:00,2026-08-16T18:00:00,2026-08-28T18:00:00,Closed,2,SYNTHETIC
+EC-00248,Synthetic engineering change 00248,Compliance Update,Medium,Orion,Configuration Management,2026-10-14T23:00:00,2026-10-20T23:00:00,2026-11-01T20:00:00,,Approved,2,SYNTHETIC
+EC-00249,Synthetic engineering change 00249,Supplier Substitution,Low,Atlas,Configuration Management,2025-11-05T04:00:00,2025-11-05T04:00:00,2025-11-21T08:00:00,,Approved,3,SYNTHETIC
+EC-00250,Synthetic engineering change 00250,Compliance Update,Critical,Orion,Supply Chain,2025-12-28T10:00:00,2025-12-29T10:00:00,2026-01-19T14:00:00,2026-02-04T14:00:00,Closed,4,SYNTHETIC
+EC-00251,Synthetic engineering change 00251,Documentation,High,Atlas,Program Management,2026-10-13T07:00:00,2026-10-20T07:00:00,,,In Review,4,SYNTHETIC
+EC-00252,Synthetic engineering change 00252,Compliance Update,High,Atlas,Manufacturing,2026-05-18T03:00:00,2026-05-24T03:00:00,2026-06-07T16:00:00,2026-06-24T16:00:00,Closed,2,SYNTHETIC
+EC-00253,Synthetic engineering change 00253,Design Revision,Low,Summit,Manufacturing,2025-10-06T07:00:00,2025-10-09T07:00:00,,,Rejected,2,SYNTHETIC
+EC-00254,Synthetic engineering change 00254,Compliance Update,Medium,Orion,Configuration Management,2026-02-17T15:00:00,2026-02-21T15:00:00,2026-03-08T12:00:00,,Approved,3,SYNTHETIC
+EC-00255,Synthetic engineering change 00255,Documentation,Medium,Atlas,Program Management,2026-06-13T09:00:00,2026-06-17T09:00:00,2026-07-09T12:00:00,2026-07-22T12:00:00,Closed,3,SYNTHETIC
+EC-00256,Synthetic engineering change 00256,Documentation,Medium,Atlas,Design Engineering,2026-01-10T16:00:00,2026-01-16T16:00:00,2026-01-29T03:00:00,,Approved,2,SYNTHETIC
+EC-00257,Synthetic engineering change 00257,Design Revision,Medium,Orion,Program Management,2025-10-08T08:00:00,2025-10-15T08:00:00,2025-11-27T00:00:00,2025-12-03T00:00:00,Closed,4,SYNTHETIC
+EC-00258,Synthetic engineering change 00258,Supplier Substitution,Low,Atlas,Design Engineering,2025-12-11T03:00:00,2025-12-13T03:00:00,2026-01-04T01:00:00,2026-01-20T01:00:00,Closed,3,SYNTHETIC
+EC-00259,Synthetic engineering change 00259,Compliance Update,Medium,Summit,Program Management,2026-06-18T15:00:00,2026-06-26T15:00:00,2026-07-10T12:00:00,,Approved,3,SYNTHETIC
+EC-00260,Synthetic engineering change 00260,Supplier Substitution,Medium,Atlas,Manufacturing,2025-10-06T15:00:00,2025-10-12T15:00:00,2025-10-29T03:00:00,,Approved,2,SYNTHETIC
+EC-00261,Synthetic engineering change 00261,Design Revision,High,Orion,Configuration Management,2026-05-09T05:00:00,2026-05-14T05:00:00,2026-06-03T15:00:00,2026-06-17T15:00:00,Closed,2,SYNTHETIC
+EC-00262,Synthetic engineering change 00262,Design Revision,High,Orion,Design Engineering,2026-03-08T17:00:00,2026-03-13T17:00:00,2026-04-02T02:00:00,2026-04-09T02:00:00,Closed,2,SYNTHETIC
+EC-00263,Synthetic engineering change 00263,Supplier Substitution,Medium,Atlas,Design Engineering,2025-10-16T16:00:00,2025-10-17T16:00:00,2025-10-30T04:00:00,2025-11-03T04:00:00,Closed,3,SYNTHETIC
+EC-00264,Synthetic engineering change 00264,Compliance Update,Medium,Atlas,Supply Chain,2026-09-14T00:00:00,2026-09-19T00:00:00,2026-10-02T21:00:00,2026-10-04T21:00:00,Closed,2,SYNTHETIC
+EC-00265,Synthetic engineering change 00265,Documentation,High,Atlas,Design Engineering,2026-07-05T03:00:00,2026-07-11T03:00:00,2026-07-17T03:00:00,2026-08-03T03:00:00,Closed,2,SYNTHETIC
+EC-00266,Synthetic engineering change 00266,Supplier Substitution,Medium,Summit,Supply Chain,2025-12-21T05:00:00,2025-12-26T05:00:00,2026-01-02T18:00:00,2026-01-15T18:00:00,Closed,2,SYNTHETIC
+EC-00267,Synthetic engineering change 00267,Compliance Update,Medium,Summit,Quality,2026-09-22T11:00:00,2026-09-24T11:00:00,2026-10-14T06:00:00,2026-11-01T06:00:00,Closed,2,SYNTHETIC
+EC-00268,Synthetic engineering change 00268,Documentation,Medium,Summit,Supply Chain,2026-09-10T11:00:00,2026-09-16T11:00:00,2026-10-06T09:00:00,2026-10-23T09:00:00,Closed,4,SYNTHETIC
+EC-00269,Synthetic engineering change 00269,Supplier Substitution,Low,Orion,Design Engineering,2026-04-14T02:00:00,2026-04-22T02:00:00,2026-05-21T03:00:00,2026-06-03T03:00:00,Closed,3,SYNTHETIC
+EC-00270,Synthetic engineering change 00270,Documentation,Low,Atlas,Quality,2025-10-08T08:00:00,2025-10-16T08:00:00,,,In Review,3,SYNTHETIC
+EC-00271,Synthetic engineering change 00271,Design Revision,Medium,Summit,Quality,2026-06-08T15:00:00,2026-06-16T15:00:00,2026-06-23T09:00:00,2026-07-05T09:00:00,Closed,2,SYNTHETIC
+EC-00272,Synthetic engineering change 00272,Process Improvement,Medium,Atlas,Design Engineering,2026-05-06T15:00:00,2026-05-07T15:00:00,2026-05-10T22:00:00,2026-05-20T22:00:00,Closed,2,SYNTHETIC
+EC-00273,Synthetic engineering change 00273,Documentation,Low,Atlas,Quality,2026-06-30T07:00:00,2026-07-07T07:00:00,,,In Review,4,SYNTHETIC
+EC-00274,Synthetic engineering change 00274,Supplier Substitution,Medium,Atlas,Design Engineering,2026-07-03T16:00:00,2026-07-03T16:00:00,2026-07-30T10:00:00,,Approved,3,SYNTHETIC
+EC-00275,Synthetic engineering change 00275,Compliance Update,Medium,Orion,Quality,2026-10-10T11:00:00,2026-10-13T11:00:00,2026-10-30T12:00:00,2026-11-06T12:00:00,Closed,2,SYNTHETIC
+EC-00276,Synthetic engineering change 00276,Compliance Update,High,Summit,Supply Chain,2026-03-20T16:00:00,2026-03-26T16:00:00,2026-04-07T14:00:00,2026-04-24T14:00:00,Closed,2,SYNTHETIC
+EC-00277,Synthetic engineering change 00277,Supplier Substitution,High,Atlas,Supply Chain,2026-06-08T11:00:00,2026-06-08T11:00:00,2026-06-22T14:00:00,2026-07-02T14:00:00,Closed,3,SYNTHETIC
+EC-00278,Synthetic engineering change 00278,Compliance Update,Low,Atlas,Design Engineering,2025-11-15T03:00:00,2025-11-22T03:00:00,2025-12-15T10:00:00,2025-12-30T10:00:00,Closed,2,SYNTHETIC
+EC-00279,Synthetic engineering change 00279,Design Revision,Medium,Orion,Quality,2026-02-10T17:00:00,2026-02-16T17:00:00,2026-03-22T21:00:00,2026-03-28T21:00:00,Closed,4,SYNTHETIC
+EC-00280,Synthetic engineering change 00280,Documentation,Medium,Orion,Program Management,2026-02-14T03:00:00,2026-02-18T03:00:00,2026-03-15T05:00:00,2026-03-17T05:00:00,Closed,2,SYNTHETIC
+EC-00281,Synthetic engineering change 00281,Documentation,Low,Orion,Manufacturing,2026-04-06T09:00:00,2026-04-07T09:00:00,2026-04-13T23:00:00,2026-04-21T23:00:00,Closed,2,SYNTHETIC
+EC-00282,Synthetic engineering change 00282,Supplier Substitution,Low,Summit,Program Management,2025-11-26T11:00:00,2025-12-04T11:00:00,2025-12-29T18:00:00,2026-01-01T18:00:00,Closed,3,SYNTHETIC
+EC-00283,Synthetic engineering change 00283,Process Improvement,Critical,Summit,Design Engineering,2026-04-12T05:00:00,2026-04-19T05:00:00,2026-05-03T20:00:00,2026-05-20T20:00:00,Closed,4,SYNTHETIC
+EC-00284,Synthetic engineering change 00284,Documentation,Low,Orion,Quality,2025-11-11T06:00:00,2025-11-12T06:00:00,2025-12-08T03:00:00,,Approved,3,SYNTHETIC
+EC-00285,Synthetic engineering change 00285,Compliance Update,High,Summit,Configuration Management,2026-07-06T13:00:00,2026-07-08T13:00:00,2026-07-23T21:00:00,,Approved,3,SYNTHETIC
+EC-00286,Synthetic engineering change 00286,Documentation,Medium,Orion,Configuration Management,2026-03-22T02:00:00,2026-03-23T02:00:00,2026-04-12T06:00:00,2026-04-22T06:00:00,Closed,3,SYNTHETIC
+EC-00287,Synthetic engineering change 00287,Documentation,Medium,Atlas,Quality,2026-09-17T14:00:00,2026-09-24T14:00:00,2026-10-17T08:00:00,,Approved,3,SYNTHETIC
+EC-00288,Synthetic engineering change 00288,Process Improvement,Medium,Atlas,Quality,2025-12-29T02:00:00,2026-01-06T02:00:00,2026-01-15T21:00:00,2026-01-29T21:00:00,Closed,2,SYNTHETIC
+EC-00289,Synthetic engineering change 00289,Design Revision,Medium,Orion,Configuration Management,2025-11-21T17:00:00,2025-11-21T17:00:00,2025-12-24T11:00:00,2026-01-07T11:00:00,Closed,4,SYNTHETIC
+EC-00290,Synthetic engineering change 00290,Process Improvement,Medium,Summit,Configuration Management,2025-11-11T04:00:00,2025-11-14T04:00:00,2025-12-01T22:00:00,2025-12-11T22:00:00,Closed,2,SYNTHETIC
+EC-00291,Synthetic engineering change 00291,Supplier Substitution,Medium,Atlas,Program Management,2026-04-04T12:00:00,2026-04-04T12:00:00,2026-04-24T05:00:00,2026-05-09T05:00:00,Closed,3,SYNTHETIC
+EC-00292,Synthetic engineering change 00292,Documentation,Medium,Summit,Program Management,2026-02-01T11:00:00,2026-02-01T11:00:00,,,In Review,2,SYNTHETIC
+EC-00293,Synthetic engineering change 00293,Compliance Update,Low,Summit,Configuration Management,2026-04-04T04:00:00,2026-04-06T04:00:00,2026-04-21T01:00:00,2026-05-08T01:00:00,Closed,2,SYNTHETIC
+EC-00294,Synthetic engineering change 00294,Design Revision,High,Summit,Program Management,2026-06-17T14:00:00,2026-06-24T14:00:00,,,In Review,4,SYNTHETIC
+EC-00295,Synthetic engineering change 00295,Compliance Update,Low,Atlas,Supply Chain,2025-12-27T12:00:00,2026-01-02T12:00:00,2026-01-19T18:00:00,2026-02-03T18:00:00,Closed,2,SYNTHETIC
+EC-00296,Synthetic engineering change 00296,Process Improvement,High,Summit,Configuration Management,2026-05-12T04:00:00,2026-05-18T04:00:00,2026-05-31T06:00:00,2026-06-09T06:00:00,Closed,2,SYNTHETIC
+EC-00297,Synthetic engineering change 00297,Supplier Substitution,Low,Atlas,Configuration Management,2026-03-25T07:00:00,2026-03-26T07:00:00,2026-04-16T12:00:00,2026-04-17T12:00:00,Closed,3,SYNTHETIC
+EC-00298,Synthetic engineering change 00298,Supplier Substitution,Low,Atlas,Design Engineering,2026-04-06T02:00:00,2026-04-08T02:00:00,2026-04-21T13:00:00,2026-05-04T13:00:00,Closed,2,SYNTHETIC
+EC-00299,Synthetic engineering change 00299,Supplier Substitution,Medium,Summit,Configuration Management,2025-12-29T02:00:00,2025-12-31T02:00:00,2026-01-20T18:00:00,2026-02-05T18:00:00,Closed,2,SYNTHETIC
+EC-00300,Synthetic engineering change 00300,Design Revision,High,Summit,Program Management,2026-03-30T07:00:00,2026-03-31T07:00:00,,,In Review,3,SYNTHETIC
+EC-00301,Synthetic engineering change 00301,Design Revision,Medium,Orion,Configuration Management,2026-05-04T08:00:00,2026-05-04T08:00:00,2026-05-21T22:00:00,2026-05-29T22:00:00,Closed,4,SYNTHETIC
+EC-00302,Synthetic engineering change 00302,Documentation,Medium,Atlas,Configuration Management,2025-12-27T03:00:00,2025-12-30T03:00:00,2026-01-15T23:00:00,,Approved,3,SYNTHETIC
+EC-00303,Synthetic engineering change 00303,Compliance Update,Low,Summit,Quality,2026-07-12T23:00:00,2026-07-17T23:00:00,2026-08-05T09:00:00,2026-08-21T09:00:00,Closed,4,SYNTHETIC
+EC-00304,Synthetic engineering change 00304,Supplier Substitution,High,Summit,Manufacturing,2026-08-25T05:00:00,2026-08-28T05:00:00,,,Rejected,3,SYNTHETIC
+EC-00305,Synthetic engineering change 00305,Supplier Substitution,High,Orion,Supply Chain,2026-07-20T14:00:00,2026-07-22T14:00:00,,,In Review,4,SYNTHETIC
+EC-00306,Synthetic engineering change 00306,Documentation,Critical,Summit,Design Engineering,2026-09-06T10:00:00,2026-09-11T10:00:00,2026-09-30T00:00:00,2026-10-11T00:00:00,Closed,4,SYNTHETIC
+EC-00307,Synthetic engineering change 00307,Compliance Update,Medium,Orion,Configuration Management,2026-10-25T13:00:00,2026-10-28T13:00:00,2026-11-14T18:00:00,,Approved,3,SYNTHETIC
+EC-00308,Synthetic engineering change 00308,Supplier Substitution,High,Atlas,Quality,2026-02-24T13:00:00,2026-02-27T13:00:00,2026-03-17T01:00:00,2026-03-25T01:00:00,Closed,3,SYNTHETIC
+EC-00309,Synthetic engineering change 00309,Supplier Substitution,Medium,Orion,Design Engineering,2026-08-25T05:00:00,2026-08-30T05:00:00,2026-09-27T19:00:00,2026-09-29T19:00:00,Closed,4,SYNTHETIC
+EC-00310,Synthetic engineering change 00310,Supplier Substitution,High,Orion,Program Management,2026-05-31T02:00:00,2026-06-06T02:00:00,2026-06-28T04:00:00,2026-07-04T04:00:00,Closed,3,SYNTHETIC
+EC-00311,Synthetic engineering change 00311,Design Revision,Medium,Orion,Configuration Management,2026-08-01T13:00:00,2026-08-05T13:00:00,2026-08-18T18:00:00,2026-08-23T18:00:00,Closed,3,SYNTHETIC
+EC-00312,Synthetic engineering change 00312,Compliance Update,High,Summit,Design Engineering,2026-10-09T10:00:00,2026-10-11T10:00:00,,,In Review,4,SYNTHETIC
+EC-00313,Synthetic engineering change 00313,Supplier Substitution,Medium,Summit,Supply Chain,2025-11-02T07:00:00,2025-11-02T07:00:00,2025-11-25T14:00:00,,Approved,4,SYNTHETIC
+EC-00314,Synthetic engineering change 00314,Process Improvement,Low,Summit,Design Engineering,2025-12-04T06:00:00,2025-12-08T06:00:00,2026-01-04T01:00:00,2026-01-08T01:00:00,Closed,3,SYNTHETIC
+EC-00315,Synthetic engineering change 00315,Documentation,Medium,Orion,Program Management,2025-12-07T12:00:00,2025-12-08T12:00:00,2025-12-26T09:00:00,,Approved,3,SYNTHETIC
+EC-00316,Synthetic engineering change 00316,Documentation,Medium,Orion,Supply Chain,2026-01-09T07:00:00,2026-01-15T07:00:00,2026-01-30T16:00:00,2026-02-14T16:00:00,Closed,3,SYNTHETIC
+EC-00317,Synthetic engineering change 00317,Design Revision,Critical,Orion,Configuration Management,2026-05-03T14:00:00,2026-05-06T14:00:00,,,Rejected,4,SYNTHETIC
+EC-00318,Synthetic engineering change 00318,Compliance Update,Medium,Orion,Configuration Management,2026-10-29T01:00:00,2026-11-06T01:00:00,2026-11-19T04:00:00,,Approved,3,SYNTHETIC
+EC-00319,Synthetic engineering change 00319,Supplier Substitution,Medium,Atlas,Program Management,2026-04-11T11:00:00,2026-04-16T11:00:00,2026-05-08T14:00:00,2026-05-19T14:00:00,Closed,2,SYNTHETIC
+EC-00320,Synthetic engineering change 00320,Supplier Substitution,Critical,Orion,Supply Chain,2026-09-30T04:00:00,2026-10-07T04:00:00,,,Rejected,4,SYNTHETIC
+EC-00321,Synthetic engineering change 00321,Compliance Update,Medium,Atlas,Configuration Management,2025-10-09T17:00:00,2025-10-17T17:00:00,2025-11-19T03:00:00,2025-11-27T03:00:00,Closed,4,SYNTHETIC
+EC-00322,Synthetic engineering change 00322,Process Improvement,High,Atlas,Configuration Management,2026-07-06T10:00:00,2026-07-09T10:00:00,2026-07-23T01:00:00,2026-08-07T01:00:00,Closed,3,SYNTHETIC
+EC-00323,Synthetic engineering change 00323,Supplier Substitution,Low,Orion,Program Management,2026-07-29T15:00:00,2026-08-05T15:00:00,2026-08-29T14:00:00,2026-09-14T14:00:00,Closed,3,SYNTHETIC
+EC-00324,Synthetic engineering change 00324,Compliance Update,Medium,Summit,Manufacturing,2025-10-07T04:00:00,2025-10-14T04:00:00,2025-10-29T19:00:00,2025-11-12T19:00:00,Closed,3,SYNTHETIC
+EC-00325,Synthetic engineering change 00325,Design Revision,High,Orion,Configuration Management,2026-10-12T13:00:00,2026-10-17T13:00:00,2026-11-04T16:00:00,2026-11-21T16:00:00,Closed,2,SYNTHETIC
+EC-00326,Synthetic engineering change 00326,Documentation,Medium,Orion,Quality,2026-09-30T00:00:00,2026-10-03T00:00:00,2026-10-10T05:00:00,2026-10-22T05:00:00,Closed,2,SYNTHETIC
+EC-00327,Synthetic engineering change 00327,Design Revision,Medium,Summit,Supply Chain,2026-04-24T06:00:00,2026-05-02T06:00:00,2026-05-19T16:00:00,2026-05-28T16:00:00,Closed,2,SYNTHETIC
+EC-00328,Synthetic engineering change 00328,Process Improvement,Low,Atlas,Configuration Management,2026-01-18T12:00:00,2026-01-25T12:00:00,2026-02-12T10:00:00,2026-02-23T10:00:00,Closed,3,SYNTHETIC
+EC-00329,Synthetic engineering change 00329,Documentation,Medium,Atlas,Quality,2025-10-28T10:00:00,2025-11-02T10:00:00,,,Rejected,2,SYNTHETIC
+EC-00330,Synthetic engineering change 00330,Compliance Update,High,Orion,Design Engineering,2025-12-13T13:00:00,2025-12-16T13:00:00,2026-01-15T19:00:00,2026-01-18T19:00:00,Closed,4,SYNTHETIC
+EC-00331,Synthetic engineering change 00331,Process Improvement,Medium,Summit,Quality,2026-10-04T00:00:00,2026-10-04T00:00:00,2026-10-27T03:00:00,,Approved,3,SYNTHETIC
+EC-00332,Synthetic engineering change 00332,Documentation,High,Atlas,Quality,2025-11-02T03:00:00,2025-11-09T03:00:00,2025-11-26T09:00:00,2025-12-13T09:00:00,Closed,4,SYNTHETIC
+EC-00333,Synthetic engineering change 00333,Design Revision,Medium,Orion,Design Engineering,2025-11-05T00:00:00,2025-11-05T00:00:00,,,In Review,3,SYNTHETIC
+EC-00334,Synthetic engineering change 00334,Compliance Update,Medium,Summit,Quality,2026-08-10T02:00:00,2026-08-17T02:00:00,2026-09-18T04:00:00,2026-09-28T04:00:00,Closed,4,SYNTHETIC
+EC-00335,Synthetic engineering change 00335,Process Improvement,Medium,Summit,Design Engineering,2026-11-09T23:00:00,2026-11-16T23:00:00,,,In Review,4,SYNTHETIC
+EC-00336,Synthetic engineering change 00336,Compliance Update,High,Summit,Configuration Management,2026-11-04T17:00:00,2026-11-07T17:00:00,2026-11-27T16:00:00,2026-11-28T16:00:00,Closed,3,SYNTHETIC
+EC-00337,Synthetic engineering change 00337,Design Revision,High,Summit,Program Management,2026-08-30T05:00:00,2026-08-30T05:00:00,,,In Review,4,SYNTHETIC
+EC-00338,Synthetic engineering change 00338,Compliance Update,Medium,Summit,Configuration Management,2026-04-06T15:00:00,2026-04-13T15:00:00,2026-05-11T10:00:00,2026-05-19T10:00:00,Closed,4,SYNTHETIC
+EC-00339,Synthetic engineering change 00339,Documentation,Medium,Summit,Quality,2026-03-27T04:00:00,2026-03-29T04:00:00,2026-04-24T06:00:00,2026-04-30T06:00:00,Closed,3,SYNTHETIC
+EC-00340,Synthetic engineering change 00340,Process Improvement,High,Orion,Configuration Management,2026-04-04T06:00:00,2026-04-04T06:00:00,2026-04-24T20:00:00,2026-04-30T20:00:00,Closed,2,SYNTHETIC
+EC-00341,Synthetic engineering change 00341,Supplier Substitution,Medium,Atlas,Design Engineering,2026-01-17T16:00:00,2026-01-19T16:00:00,2026-02-10T21:00:00,2026-02-15T21:00:00,Closed,3,SYNTHETIC
+EC-00342,Synthetic engineering change 00342,Compliance Update,Medium,Summit,Configuration Management,2026-07-16T06:00:00,2026-07-23T06:00:00,2026-08-16T05:00:00,2026-08-28T05:00:00,Closed,3,SYNTHETIC
+EC-00343,Synthetic engineering change 00343,Process Improvement,Critical,Summit,Supply Chain,2026-04-04T12:00:00,2026-04-09T12:00:00,,,In Review,4,SYNTHETIC
+EC-00344,Synthetic engineering change 00344,Design Revision,Medium,Orion,Supply Chain,2026-05-28T10:00:00,2026-05-31T10:00:00,2026-06-10T00:00:00,,Approved,2,SYNTHETIC
+EC-00345,Synthetic engineering change 00345,Process Improvement,Medium,Summit,Quality,2025-11-29T03:00:00,2025-12-04T03:00:00,2025-12-21T05:00:00,2025-12-29T05:00:00,Closed,3,SYNTHETIC
+EC-00346,Synthetic engineering change 00346,Design Revision,Medium,Atlas,Supply Chain,2026-11-05T00:00:00,2026-11-05T00:00:00,2026-11-13T15:00:00,2026-11-21T15:00:00,Closed,3,SYNTHETIC
+EC-00347,Synthetic engineering change 00347,Supplier Substitution,Medium,Orion,Manufacturing,2026-11-04T06:00:00,2026-11-06T06:00:00,,,In Review,3,SYNTHETIC
+EC-00348,Synthetic engineering change 00348,Design Revision,High,Orion,Quality,2025-10-12T17:00:00,2025-10-18T17:00:00,,,In Review,3,SYNTHETIC
+EC-00349,Synthetic engineering change 00349,Documentation,Low,Atlas,Supply Chain,2026-04-01T10:00:00,2026-04-05T10:00:00,2026-04-13T17:00:00,2026-04-16T17:00:00,Closed,2,SYNTHETIC
+EC-00350,Synthetic engineering change 00350,Process Improvement,High,Orion,Configuration Management,2026-09-20T02:00:00,2026-09-24T02:00:00,2026-09-30T15:00:00,2026-10-02T15:00:00,Closed,2,SYNTHETIC
+EC-00351,Synthetic engineering change 00351,Documentation,High,Atlas,Quality,2026-06-24T17:00:00,2026-07-01T17:00:00,2026-07-24T17:00:00,,Approved,3,SYNTHETIC
+EC-00352,Synthetic engineering change 00352,Documentation,High,Atlas,Quality,2025-12-23T05:00:00,2025-12-29T05:00:00,,,In Review,4,SYNTHETIC
+EC-00353,Synthetic engineering change 00353,Design Revision,High,Orion,Quality,2026-07-31T14:00:00,2026-08-03T14:00:00,2026-08-15T18:00:00,2026-08-18T18:00:00,Closed,2,SYNTHETIC
+EC-00354,Synthetic engineering change 00354,Compliance Update,High,Orion,Manufacturing,2025-12-17T01:00:00,2025-12-18T01:00:00,2026-01-15T16:00:00,2026-01-24T16:00:00,Closed,3,SYNTHETIC
+EC-00355,Synthetic engineering change 00355,Process Improvement,High,Orion,Design Engineering,2026-08-31T06:00:00,2026-09-02T06:00:00,2026-10-09T18:00:00,2026-10-16T18:00:00,Closed,4,SYNTHETIC
+EC-00356,Synthetic engineering change 00356,Documentation,Low,Orion,Supply Chain,2025-12-06T09:00:00,2025-12-11T09:00:00,2025-12-21T17:00:00,2026-01-01T17:00:00,Closed,2,SYNTHETIC
+EC-00357,Synthetic engineering change 00357,Process Improvement,Low,Orion,Quality,2026-08-08T07:00:00,2026-08-08T07:00:00,,,In Review,4,SYNTHETIC
+EC-00358,Synthetic engineering change 00358,Design Revision,Medium,Summit,Quality,2026-06-25T04:00:00,2026-06-25T04:00:00,2026-07-24T12:00:00,2026-08-08T12:00:00,Closed,4,SYNTHETIC
+EC-00359,Synthetic engineering change 00359,Process Improvement,High,Summit,Configuration Management,2026-05-14T12:00:00,2026-05-21T12:00:00,,,In Review,3,SYNTHETIC
+EC-00360,Synthetic engineering change 00360,Documentation,Medium,Atlas,Manufacturing,2025-12-16T09:00:00,2025-12-24T09:00:00,2026-01-03T22:00:00,2026-01-17T22:00:00,Closed,2,SYNTHETIC
+EC-00361,Synthetic engineering change 00361,Supplier Substitution,Medium,Orion,Design Engineering,2026-08-21T02:00:00,2026-08-25T02:00:00,2026-09-02T10:00:00,2026-09-05T10:00:00,Closed,4,SYNTHETIC
+EC-00362,Synthetic engineering change 00362,Compliance Update,Low,Orion,Quality,2025-10-05T10:00:00,2025-10-13T10:00:00,2025-11-03T10:00:00,2025-11-09T10:00:00,Closed,3,SYNTHETIC
+EC-00363,Synthetic engineering change 00363,Design Revision,Low,Atlas,Configuration Management,2025-12-24T12:00:00,2025-12-31T12:00:00,2026-01-16T20:00:00,2026-01-25T20:00:00,Closed,3,SYNTHETIC
+EC-00364,Synthetic engineering change 00364,Documentation,Medium,Atlas,Program Management,2026-02-25T16:00:00,2026-02-27T16:00:00,2026-03-11T03:00:00,2026-03-21T03:00:00,Closed,2,SYNTHETIC
+EC-00365,Synthetic engineering change 00365,Process Improvement,Critical,Atlas,Supply Chain,2026-07-29T23:00:00,2026-07-29T23:00:00,2026-08-18T21:00:00,2026-09-05T21:00:00,Closed,4,SYNTHETIC
+EC-00366,Synthetic engineering change 00366,Compliance Update,Medium,Atlas,Quality,2025-12-06T02:00:00,2025-12-07T02:00:00,2025-12-20T08:00:00,2025-12-21T08:00:00,Closed,2,SYNTHETIC
+EC-00367,Synthetic engineering change 00367,Supplier Substitution,High,Orion,Supply Chain,2025-10-31T14:00:00,2025-11-03T14:00:00,2025-11-21T04:00:00,,Approved,3,SYNTHETIC
+EC-00368,Synthetic engineering change 00368,Design Revision,Critical,Atlas,Program Management,2026-05-21T13:00:00,2026-05-28T13:00:00,2026-06-22T03:00:00,2026-07-08T03:00:00,Closed,4,SYNTHETIC
+EC-00369,Synthetic engineering change 00369,Process Improvement,Medium,Summit,Configuration Management,2026-08-09T12:00:00,2026-08-17T12:00:00,2026-08-31T06:00:00,2026-09-07T06:00:00,Closed,3,SYNTHETIC
+EC-00370,Synthetic engineering change 00370,Supplier Substitution,High,Summit,Configuration Management,2025-12-11T12:00:00,2025-12-15T12:00:00,2026-01-17T23:00:00,2026-02-01T23:00:00,Closed,4,SYNTHETIC
+EC-00371,Synthetic engineering change 00371,Process Improvement,High,Atlas,Design Engineering,2026-05-04T15:00:00,2026-05-08T15:00:00,2026-05-15T21:00:00,2026-05-21T21:00:00,Closed,2,SYNTHETIC
+EC-00372,Synthetic engineering change 00372,Documentation,Low,Summit,Supply Chain,2026-07-31T02:00:00,2026-08-03T02:00:00,2026-08-12T21:00:00,2026-08-29T21:00:00,Closed,2,SYNTHETIC
+EC-00373,Synthetic engineering change 00373,Compliance Update,High,Orion,Supply Chain,2026-10-03T10:00:00,2026-10-09T10:00:00,,,In Review,4,SYNTHETIC
+EC-00374,Synthetic engineering change 00374,Design Revision,Critical,Summit,Manufacturing,2026-10-16T02:00:00,2026-10-22T02:00:00,,,In Review,4,SYNTHETIC
+EC-00375,Synthetic engineering change 00375,Design Revision,High,Summit,Design Engineering,2025-12-11T11:00:00,2025-12-11T11:00:00,2025-12-19T04:00:00,2025-12-20T04:00:00,Closed,2,SYNTHETIC
+EC-00376,Synthetic engineering change 00376,Design Revision,High,Atlas,Design Engineering,2025-10-27T14:00:00,2025-11-03T14:00:00,2025-11-22T21:00:00,,Approved,3,SYNTHETIC
+EC-00377,Synthetic engineering change 00377,Documentation,High,Atlas,Supply Chain,2026-03-07T05:00:00,2026-03-08T05:00:00,2026-03-19T16:00:00,2026-03-29T16:00:00,Closed,3,SYNTHETIC
+EC-00378,Synthetic engineering change 00378,Supplier Substitution,Medium,Atlas,Configuration Management,2026-07-02T11:00:00,2026-07-03T11:00:00,2026-07-23T01:00:00,2026-07-26T01:00:00,Closed,2,SYNTHETIC
+EC-00379,Synthetic engineering change 00379,Documentation,Critical,Orion,Program Management,2026-07-10T02:00:00,2026-07-16T02:00:00,2026-08-02T00:00:00,2026-08-05T00:00:00,Closed,4,SYNTHETIC
+EC-00380,Synthetic engineering change 00380,Process Improvement,High,Orion,Design Engineering,2025-12-21T16:00:00,2025-12-21T16:00:00,2026-01-04T01:00:00,2026-01-14T01:00:00,Closed,2,SYNTHETIC
+EC-00381,Synthetic engineering change 00381,Process Improvement,High,Atlas,Configuration Management,2026-10-06T03:00:00,2026-10-13T03:00:00,,,In Review,3,SYNTHETIC
+EC-00382,Synthetic engineering change 00382,Process Improvement,High,Summit,Configuration Management,2026-10-04T12:00:00,2026-10-05T12:00:00,2026-10-29T14:00:00,2026-11-05T14:00:00,Closed,4,SYNTHETIC
+EC-00383,Synthetic engineering change 00383,Supplier Substitution,Medium,Orion,Quality,2026-05-26T04:00:00,2026-06-02T04:00:00,2026-06-20T19:00:00,2026-06-24T19:00:00,Closed,3,SYNTHETIC
+EC-00384,Synthetic engineering change 00384,Compliance Update,Critical,Orion,Design Engineering,2026-05-10T17:00:00,2026-05-16T17:00:00,2026-06-01T21:00:00,2026-06-16T21:00:00,Closed,4,SYNTHETIC
+EC-00385,Synthetic engineering change 00385,Design Revision,Medium,Summit,Manufacturing,2026-02-21T11:00:00,2026-03-01T11:00:00,2026-03-23T16:00:00,2026-03-29T16:00:00,Closed,4,SYNTHETIC
+EC-00386,Synthetic engineering change 00386,Process Improvement,Medium,Orion,Supply Chain,2026-01-08T17:00:00,2026-01-10T17:00:00,2026-02-09T22:00:00,2026-02-25T22:00:00,Closed,4,SYNTHETIC
+EC-00387,Synthetic engineering change 00387,Process Improvement,High,Atlas,Design Engineering,2026-03-11T07:00:00,2026-03-18T07:00:00,2026-04-04T12:00:00,2026-04-12T12:00:00,Closed,2,SYNTHETIC
+EC-00388,Synthetic engineering change 00388,Process Improvement,High,Summit,Program Management,2025-10-15T05:00:00,2025-10-17T05:00:00,2025-10-23T05:00:00,2025-11-05T05:00:00,Closed,2,SYNTHETIC
+EC-00389,Synthetic engineering change 00389,Supplier Substitution,Medium,Atlas,Manufacturing,2026-06-20T23:00:00,2026-06-26T23:00:00,2026-07-14T16:00:00,2026-07-28T16:00:00,Closed,2,SYNTHETIC
+EC-00390,Synthetic engineering change 00390,Design Revision,High,Orion,Manufacturing,2026-07-05T13:00:00,2026-07-10T13:00:00,2026-07-25T21:00:00,2026-07-30T21:00:00,Closed,2,SYNTHETIC
+EC-00391,Synthetic engineering change 00391,Design Revision,Medium,Atlas,Manufacturing,2026-03-13T11:00:00,2026-03-13T11:00:00,2026-04-22T00:00:00,2026-04-30T00:00:00,Closed,4,SYNTHETIC
+EC-00392,Synthetic engineering change 00392,Documentation,High,Atlas,Design Engineering,2026-08-08T02:00:00,2026-08-09T02:00:00,,,Rejected,4,SYNTHETIC
+EC-00393,Synthetic engineering change 00393,Supplier Substitution,Medium,Atlas,Supply Chain,2026-02-16T16:00:00,2026-02-21T16:00:00,2026-03-11T13:00:00,2026-03-29T13:00:00,Closed,4,SYNTHETIC
+EC-00394,Synthetic engineering change 00394,Compliance Update,High,Orion,Program Management,2026-03-13T11:00:00,2026-03-15T11:00:00,,,In Review,3,SYNTHETIC
+EC-00395,Synthetic engineering change 00395,Compliance Update,Medium,Orion,Configuration Management,2026-08-01T12:00:00,2026-08-07T12:00:00,,,In Review,3,SYNTHETIC
+EC-00396,Synthetic engineering change 00396,Compliance Update,Low,Orion,Configuration Management,2026-08-30T02:00:00,2026-09-07T02:00:00,2026-09-24T07:00:00,2026-10-05T07:00:00,Closed,3,SYNTHETIC
+EC-00397,Synthetic engineering change 00397,Documentation,Medium,Orion,Program Management,2026-02-24T12:00:00,2026-03-03T12:00:00,2026-03-30T12:00:00,2026-04-10T12:00:00,Closed,4,SYNTHETIC
+EC-00398,Synthetic engineering change 00398,Process Improvement,Medium,Atlas,Design Engineering,2026-07-15T02:00:00,2026-07-18T02:00:00,2026-07-31T19:00:00,2026-08-03T19:00:00,Closed,3,SYNTHETIC
+EC-00399,Synthetic engineering change 00399,Documentation,Low,Atlas,Configuration Management,2026-02-03T15:00:00,2026-02-08T15:00:00,2026-03-19T21:00:00,2026-04-01T21:00:00,Closed,3,SYNTHETIC
+EC-00400,Synthetic engineering change 00400,Documentation,Medium,Summit,Quality,2026-10-16T00:00:00,2026-10-23T00:00:00,2026-11-14T01:00:00,2026-11-21T01:00:00,Closed,3,SYNTHETIC
+EC-00401,Synthetic engineering change 00401,Design Revision,Medium,Summit,Configuration Management,2025-12-04T23:00:00,2025-12-06T23:00:00,2025-12-23T21:00:00,2025-12-27T21:00:00,Closed,2,SYNTHETIC
+EC-00402,Synthetic engineering change 00402,Supplier Substitution,Low,Orion,Configuration Management,2026-05-11T17:00:00,2026-05-18T17:00:00,,,Rejected,4,SYNTHETIC
+EC-00403,Synthetic engineering change 00403,Documentation,Low,Orion,Configuration Management,2026-03-19T15:00:00,2026-03-20T15:00:00,2026-03-29T09:00:00,2026-04-07T09:00:00,Closed,3,SYNTHETIC
+EC-00404,Synthetic engineering change 00404,Process Improvement,Medium,Orion,Manufacturing,2026-04-26T11:00:00,2026-05-01T11:00:00,2026-05-19T07:00:00,2026-05-25T07:00:00,Closed,2,SYNTHETIC
+EC-00405,Synthetic engineering change 00405,Compliance Update,Medium,Atlas,Program Management,2025-10-13T15:00:00,2025-10-13T15:00:00,,,In Review,4,SYNTHETIC
+EC-00406,Synthetic engineering change 00406,Design Revision,High,Atlas,Program Management,2025-11-19T01:00:00,2025-11-22T01:00:00,2025-12-20T14:00:00,2026-01-02T14:00:00,Closed,3,SYNTHETIC
+EC-00407,Synthetic engineering change 00407,Design Revision,Critical,Summit,Design Engineering,2026-04-26T05:00:00,2026-04-29T05:00:00,2026-05-18T08:00:00,2026-05-23T08:00:00,Closed,4,SYNTHETIC
+EC-00408,Synthetic engineering change 00408,Process Improvement,Medium,Orion,Manufacturing,2026-07-26T15:00:00,2026-07-28T15:00:00,2026-08-18T13:00:00,,Approved,2,SYNTHETIC
+EC-00409,Synthetic engineering change 00409,Compliance Update,Medium,Atlas,Manufacturing,2026-04-12T15:00:00,2026-04-17T15:00:00,2026-04-29T10:00:00,2026-05-14T10:00:00,Closed,2,SYNTHETIC
+EC-00410,Synthetic engineering change 00410,Supplier Substitution,Medium,Orion,Quality,2026-03-30T04:00:00,2026-04-01T04:00:00,,,Rejected,4,SYNTHETIC
+EC-00411,Synthetic engineering change 00411,Design Revision,Medium,Orion,Quality,2026-04-15T08:00:00,2026-04-20T08:00:00,2026-05-11T20:00:00,,Approved,3,SYNTHETIC
+EC-00412,Synthetic engineering change 00412,Compliance Update,Medium,Summit,Configuration Management,2026-08-04T13:00:00,2026-08-11T13:00:00,2026-08-29T04:00:00,2026-08-31T04:00:00,Closed,4,SYNTHETIC
+EC-00413,Synthetic engineering change 00413,Process Improvement,Medium,Orion,Program Management,2026-04-15T17:00:00,2026-04-20T17:00:00,,,In Review,2,SYNTHETIC
+EC-00414,Synthetic engineering change 00414,Compliance Update,High,Orion,Configuration Management,2026-01-25T10:00:00,2026-02-02T10:00:00,2026-02-17T02:00:00,,Approved,3,SYNTHETIC
+EC-00415,Synthetic engineering change 00415,Supplier Substitution,Medium,Orion,Configuration Management,2026-04-24T03:00:00,2026-05-02T03:00:00,2026-06-11T06:00:00,2026-06-25T06:00:00,Closed,4,SYNTHETIC
+EC-00416,Synthetic engineering change 00416,Process Improvement,Critical,Orion,Configuration Management,2026-08-14T08:00:00,2026-08-16T08:00:00,,,Rejected,4,SYNTHETIC
+EC-00417,Synthetic engineering change 00417,Supplier Substitution,Medium,Atlas,Supply Chain,2026-01-11T23:00:00,2026-01-11T23:00:00,,,In Review,2,SYNTHETIC
+EC-00418,Synthetic engineering change 00418,Documentation,Medium,Orion,Configuration Management,2026-04-07T07:00:00,2026-04-10T07:00:00,2026-05-16T14:00:00,2026-05-17T14:00:00,Closed,4,SYNTHETIC
+EC-00419,Synthetic engineering change 00419,Documentation,High,Summit,Supply Chain,2026-04-30T12:00:00,2026-05-07T12:00:00,2026-05-27T01:00:00,2026-06-03T01:00:00,Closed,3,SYNTHETIC
+EC-00420,Synthetic engineering change 00420,Compliance Update,Medium,Atlas,Supply Chain,2026-02-09T08:00:00,2026-02-16T08:00:00,2026-02-26T23:00:00,2026-03-11T23:00:00,Closed,2,SYNTHETIC
+EC-00421,Synthetic engineering change 00421,Supplier Substitution,High,Orion,Program Management,2026-09-06T11:00:00,2026-09-06T11:00:00,,,Rejected,2,SYNTHETIC
+EC-00422,Synthetic engineering change 00422,Design Revision,Low,Atlas,Program Management,2026-02-21T09:00:00,2026-02-22T09:00:00,2026-03-12T08:00:00,2026-03-23T08:00:00,Closed,3,SYNTHETIC
+EC-00423,Synthetic engineering change 00423,Supplier Substitution,Medium,Orion,Supply Chain,2026-09-19T14:00:00,2026-09-25T14:00:00,2026-10-10T21:00:00,2026-10-23T21:00:00,Closed,3,SYNTHETIC
+EC-00424,Synthetic engineering change 00424,Documentation,High,Atlas,Supply Chain,2025-11-27T17:00:00,2025-11-27T17:00:00,2025-12-07T20:00:00,,Approved,2,SYNTHETIC
+EC-00425,Synthetic engineering change 00425,Design Revision,Medium,Orion,Design Engineering,2026-02-01T17:00:00,2026-02-02T17:00:00,2026-02-07T01:00:00,,Approved,2,SYNTHETIC
+EC-00426,Synthetic engineering change 00426,Design Revision,High,Atlas,Supply Chain,2026-03-30T08:00:00,2026-04-04T08:00:00,,,In Review,3,SYNTHETIC
+EC-00427,Synthetic engineering change 00427,Design Revision,Medium,Summit,Program Management,2026-01-06T12:00:00,2026-01-08T12:00:00,2026-02-02T19:00:00,2026-02-19T19:00:00,Closed,4,SYNTHETIC
+EC-00428,Synthetic engineering change 00428,Documentation,Critical,Atlas,Manufacturing,2026-03-18T01:00:00,2026-03-25T01:00:00,2026-04-17T03:00:00,2026-05-05T03:00:00,Closed,4,SYNTHETIC
+EC-00429,Synthetic engineering change 00429,Supplier Substitution,Medium,Orion,Design Engineering,2025-10-21T01:00:00,2025-10-24T01:00:00,,,In Review,4,SYNTHETIC
+EC-00430,Synthetic engineering change 00430,Documentation,Low,Orion,Manufacturing,2026-05-11T13:00:00,2026-05-12T13:00:00,2026-05-26T07:00:00,2026-06-06T07:00:00,Closed,2,SYNTHETIC
+EC-00431,Synthetic engineering change 00431,Process Improvement,Medium,Summit,Quality,2026-08-30T14:00:00,2026-09-02T14:00:00,2026-09-21T19:00:00,2026-09-29T19:00:00,Closed,3,SYNTHETIC
+EC-00432,Synthetic engineering change 00432,Compliance Update,Medium,Summit,Program Management,2026-01-07T23:00:00,2026-01-10T23:00:00,,,In Review,3,SYNTHETIC
+EC-00433,Synthetic engineering change 00433,Process Improvement,Medium,Summit,Manufacturing,2025-11-29T14:00:00,2025-12-07T14:00:00,,,In Review,4,SYNTHETIC
+EC-00434,Synthetic engineering change 00434,Supplier Substitution,Medium,Atlas,Configuration Management,2026-09-08T10:00:00,2026-09-13T10:00:00,2026-10-11T00:00:00,2026-10-23T00:00:00,Closed,4,SYNTHETIC
+EC-00435,Synthetic engineering change 00435,Supplier Substitution,Medium,Orion,Manufacturing,2026-03-19T15:00:00,2026-03-21T15:00:00,2026-03-31T13:00:00,2026-04-11T13:00:00,Closed,2,SYNTHETIC
+EC-00436,Synthetic engineering change 00436,Design Revision,Low,Summit,Manufacturing,2026-04-22T14:00:00,2026-04-27T14:00:00,2026-05-13T21:00:00,2026-05-27T21:00:00,Closed,3,SYNTHETIC
+EC-00437,Synthetic engineering change 00437,Process Improvement,Medium,Orion,Manufacturing,2025-10-13T17:00:00,2025-10-20T17:00:00,2025-11-20T10:00:00,2025-11-21T10:00:00,Closed,3,SYNTHETIC
+EC-00438,Synthetic engineering change 00438,Supplier Substitution,Medium,Atlas,Manufacturing,2026-05-12T16:00:00,2026-05-15T16:00:00,2026-05-27T02:00:00,2026-05-29T02:00:00,Closed,3,SYNTHETIC
+EC-00439,Synthetic engineering change 00439,Design Revision,Medium,Atlas,Quality,2026-09-27T17:00:00,2026-09-27T17:00:00,2026-10-16T16:00:00,,Approved,2,SYNTHETIC
+EC-00440,Synthetic engineering change 00440,Documentation,Medium,Summit,Manufacturing,2026-04-28T03:00:00,2026-05-03T03:00:00,2026-06-19T12:00:00,2026-06-29T12:00:00,Closed,4,SYNTHETIC
+EC-00441,Synthetic engineering change 00441,Documentation,Medium,Summit,Configuration Management,2026-05-11T13:00:00,2026-05-17T13:00:00,2026-05-30T00:00:00,,Approved,2,SYNTHETIC
+EC-00442,Synthetic engineering change 00442,Design Revision,High,Summit,Design Engineering,2026-03-11T15:00:00,2026-03-19T15:00:00,2026-04-04T16:00:00,2026-04-19T16:00:00,Closed,3,SYNTHETIC
+EC-00443,Synthetic engineering change 00443,Supplier Substitution,Critical,Summit,Quality,2026-09-15T02:00:00,2026-09-20T02:00:00,2026-10-09T14:00:00,2026-10-18T14:00:00,Closed,4,SYNTHETIC
+EC-00444,Synthetic engineering change 00444,Supplier Substitution,High,Orion,Design Engineering,2025-10-31T08:00:00,2025-11-05T08:00:00,2025-11-28T05:00:00,,Approved,3,SYNTHETIC
+EC-00445,Synthetic engineering change 00445,Documentation,Medium,Orion,Design Engineering,2026-03-30T00:00:00,2026-04-06T00:00:00,2026-04-29T21:00:00,2026-05-05T21:00:00,Closed,3,SYNTHETIC
+EC-00446,Synthetic engineering change 00446,Supplier Substitution,Low,Orion,Program Management,2026-08-13T13:00:00,2026-08-19T13:00:00,,,In Review,4,SYNTHETIC
+EC-00447,Synthetic engineering change 00447,Design Revision,Medium,Orion,Supply Chain,2026-03-07T04:00:00,2026-03-12T04:00:00,2026-03-23T02:00:00,2026-04-02T02:00:00,Closed,2,SYNTHETIC
+EC-00448,Synthetic engineering change 00448,Compliance Update,Medium,Atlas,Configuration Management,2026-03-03T05:00:00,2026-03-05T05:00:00,2026-03-19T07:00:00,2026-03-20T07:00:00,Closed,2,SYNTHETIC
+EC-00449,Synthetic engineering change 00449,Design Revision,High,Atlas,Design Engineering,2026-09-26T17:00:00,2026-10-04T17:00:00,2026-10-19T00:00:00,2026-11-01T00:00:00,Closed,3,SYNTHETIC
+EC-00450,Synthetic engineering change 00450,Documentation,Medium,Atlas,Supply Chain,2025-12-17T03:00:00,2025-12-25T03:00:00,,,In Review,2,SYNTHETIC
+EC-00451,Synthetic engineering change 00451,Supplier Substitution,Medium,Summit,Configuration Management,2025-12-03T11:00:00,2025-12-10T11:00:00,2026-01-08T12:00:00,2026-01-12T12:00:00,Closed,4,SYNTHETIC
+EC-00452,Synthetic engineering change 00452,Design Revision,Medium,Orion,Configuration Management,2026-06-23T05:00:00,2026-06-26T05:00:00,2026-08-04T03:00:00,2026-08-05T03:00:00,Closed,4,SYNTHETIC
+EC-00453,Synthetic engineering change 00453,Supplier Substitution,High,Summit,Quality,2026-06-14T07:00:00,2026-06-22T07:00:00,2026-07-15T04:00:00,2026-07-25T04:00:00,Closed,3,SYNTHETIC
+EC-00454,Synthetic engineering change 00454,Compliance Update,High,Orion,Configuration Management,2026-03-07T04:00:00,2026-03-13T04:00:00,2026-03-20T22:00:00,2026-04-07T22:00:00,Closed,2,SYNTHETIC
+EC-00455,Synthetic engineering change 00455,Design Revision,Critical,Orion,Supply Chain,2026-09-25T00:00:00,2026-10-01T00:00:00,2026-10-14T12:00:00,2026-10-31T12:00:00,Closed,4,SYNTHETIC
+EC-00456,Synthetic engineering change 00456,Compliance Update,High,Orion,Supply Chain,2026-10-23T09:00:00,2026-10-25T09:00:00,2026-11-08T19:00:00,2026-11-09T19:00:00,Closed,3,SYNTHETIC
+EC-00457,Synthetic engineering change 00457,Compliance Update,Medium,Atlas,Manufacturing,2026-08-27T07:00:00,2026-08-28T07:00:00,2026-09-10T00:00:00,2026-09-13T00:00:00,Closed,2,SYNTHETIC
+EC-00458,Synthetic engineering change 00458,Process Improvement,Medium,Orion,Configuration Management,2025-11-27T06:00:00,2025-11-30T06:00:00,2025-12-11T06:00:00,2025-12-28T06:00:00,Closed,2,SYNTHETIC
+EC-00459,Synthetic engineering change 00459,Documentation,Low,Atlas,Quality,2026-06-05T10:00:00,2026-06-05T10:00:00,2026-06-27T17:00:00,2026-07-07T17:00:00,Closed,3,SYNTHETIC
+EC-00460,Synthetic engineering change 00460,Compliance Update,Medium,Atlas,Manufacturing,2026-02-12T07:00:00,2026-02-17T07:00:00,2026-03-11T19:00:00,2026-03-17T19:00:00,Closed,3,SYNTHETIC
+EC-00461,Synthetic engineering change 00461,Compliance Update,Medium,Summit,Quality,2026-11-05T17:00:00,2026-11-07T17:00:00,2026-11-23T16:00:00,,Approved,2,SYNTHETIC
+EC-00462,Synthetic engineering change 00462,Process Improvement,Medium,Orion,Manufacturing,2026-02-26T16:00:00,2026-03-03T16:00:00,2026-03-20T09:00:00,2026-03-25T09:00:00,Closed,2,SYNTHETIC
+EC-00463,Synthetic engineering change 00463,Documentation,High,Atlas,Design Engineering,2025-10-12T02:00:00,2025-10-12T02:00:00,2025-11-08T22:00:00,2025-11-12T22:00:00,Closed,4,SYNTHETIC
+EC-00464,Synthetic engineering change 00464,Design Revision,Low,Summit,Configuration Management,2026-06-18T05:00:00,2026-06-26T05:00:00,2026-07-08T06:00:00,2026-07-23T06:00:00,Closed,2,SYNTHETIC
+EC-00465,Synthetic engineering change 00465,Documentation,Medium,Orion,Configuration Management,2026-08-29T04:00:00,2026-09-01T04:00:00,2026-09-26T01:00:00,2026-09-27T01:00:00,Closed,2,SYNTHETIC
+EC-00466,Synthetic engineering change 00466,Process Improvement,Medium,Orion,Manufacturing,2026-01-23T00:00:00,2026-01-27T00:00:00,2026-02-02T06:00:00,,Approved,2,SYNTHETIC
+EC-00467,Synthetic engineering change 00467,Design Revision,Medium,Summit,Supply Chain,2026-03-11T07:00:00,2026-03-16T07:00:00,2026-04-09T00:00:00,2026-04-13T00:00:00,Closed,3,SYNTHETIC
+EC-00468,Synthetic engineering change 00468,Design Revision,Low,Atlas,Manufacturing,2026-09-24T09:00:00,2026-09-24T09:00:00,2026-10-11T15:00:00,2026-10-21T15:00:00,Closed,3,SYNTHETIC
+EC-00469,Synthetic engineering change 00469,Documentation,High,Summit,Quality,2026-05-17T15:00:00,2026-05-24T15:00:00,2026-06-07T07:00:00,2026-06-11T07:00:00,Closed,2,SYNTHETIC
+EC-00470,Synthetic engineering change 00470,Documentation,High,Orion,Design Engineering,2026-07-23T04:00:00,2026-07-26T04:00:00,,,In Review,4,SYNTHETIC
+EC-00471,Synthetic engineering change 00471,Process Improvement,Medium,Atlas,Manufacturing,2025-11-16T17:00:00,2025-11-18T17:00:00,2025-12-15T05:00:00,2026-01-02T05:00:00,Closed,4,SYNTHETIC
+EC-00472,Synthetic engineering change 00472,Compliance Update,High,Summit,Program Management,2025-11-01T03:00:00,2025-11-01T03:00:00,2025-11-21T22:00:00,2025-11-26T22:00:00,Closed,3,SYNTHETIC
+EC-00473,Synthetic engineering change 00473,Supplier Substitution,High,Orion,Program Management,2026-02-05T14:00:00,2026-02-12T14:00:00,2026-03-18T17:00:00,2026-03-25T17:00:00,Closed,4,SYNTHETIC
+EC-00474,Synthetic engineering change 00474,Process Improvement,Critical,Summit,Supply Chain,2026-06-03T16:00:00,2026-06-07T16:00:00,2026-06-20T22:00:00,,Approved,4,SYNTHETIC
+EC-00475,Synthetic engineering change 00475,Supplier Substitution,Medium,Orion,Program Management,2026-04-19T14:00:00,2026-04-22T14:00:00,,,Rejected,4,SYNTHETIC
+EC-00476,Synthetic engineering change 00476,Process Improvement,Medium,Orion,Supply Chain,2026-10-04T13:00:00,2026-10-11T13:00:00,2026-11-05T05:00:00,2026-11-23T05:00:00,Closed,4,SYNTHETIC
+EC-00477,Synthetic engineering change 00477,Process Improvement,High,Orion,Quality,2026-10-18T07:00:00,2026-10-25T07:00:00,,,In Review,4,SYNTHETIC
+EC-00478,Synthetic engineering change 00478,Supplier Substitution,High,Atlas,Quality,2025-12-02T10:00:00,2025-12-04T10:00:00,2026-01-10T23:00:00,2026-01-15T23:00:00,Closed,3,SYNTHETIC
+EC-00479,Synthetic engineering change 00479,Design Revision,High,Orion,Quality,2025-11-20T02:00:00,2025-11-26T02:00:00,,,In Review,4,SYNTHETIC
+EC-00480,Synthetic engineering change 00480,Documentation,Medium,Orion,Manufacturing,2026-08-03T10:00:00,2026-08-06T10:00:00,2026-08-20T05:00:00,2026-09-03T05:00:00,Closed,3,SYNTHETIC
+EC-00481,Synthetic engineering change 00481,Design Revision,Medium,Orion,Manufacturing,2026-04-22T07:00:00,2026-04-28T07:00:00,2026-05-15T03:00:00,2026-05-24T03:00:00,Closed,2,SYNTHETIC
+EC-00482,Synthetic engineering change 00482,Supplier Substitution,Medium,Atlas,Supply Chain,2026-06-26T16:00:00,2026-07-01T16:00:00,2026-07-23T14:00:00,2026-08-04T14:00:00,Closed,3,SYNTHETIC
+EC-00483,Synthetic engineering change 00483,Supplier Substitution,Medium,Atlas,Manufacturing,2026-10-22T08:00:00,2026-10-28T08:00:00,2026-11-12T15:00:00,2026-11-25T15:00:00,Closed,3,SYNTHETIC
+EC-00484,Synthetic engineering change 00484,Documentation,High,Atlas,Configuration Management,2026-09-14T10:00:00,2026-09-15T10:00:00,2026-10-02T16:00:00,2026-10-06T16:00:00,Closed,3,SYNTHETIC
+EC-00485,Synthetic engineering change 00485,Documentation,Low,Orion,Configuration Management,2026-03-08T01:00:00,2026-03-10T01:00:00,,,In Review,4,SYNTHETIC
+EC-00486,Synthetic engineering change 00486,Design Revision,Medium,Summit,Supply Chain,2026-09-28T15:00:00,2026-09-29T15:00:00,,,Rejected,3,SYNTHETIC
+EC-00487,Synthetic engineering change 00487,Documentation,Medium,Atlas,Supply Chain,2025-12-11T02:00:00,2025-12-15T02:00:00,2025-12-26T11:00:00,2025-12-29T11:00:00,Closed,2,SYNTHETIC
+EC-00488,Synthetic engineering change 00488,Compliance Update,Medium,Summit,Program Management,2026-04-07T12:00:00,2026-04-07T12:00:00,2026-04-24T18:00:00,2026-05-09T18:00:00,Closed,2,SYNTHETIC
+EC-00489,Synthetic engineering change 00489,Compliance Update,High,Atlas,Quality,2026-06-26T07:00:00,2026-07-03T07:00:00,,,Rejected,4,SYNTHETIC
+EC-00490,Synthetic engineering change 00490,Compliance Update,Low,Summit,Quality,2025-10-18T23:00:00,2025-10-22T23:00:00,2025-11-05T00:00:00,2025-11-11T00:00:00,Closed,3,SYNTHETIC
+EC-00491,Synthetic engineering change 00491,Compliance Update,Medium,Orion,Manufacturing,2026-08-20T13:00:00,2026-08-20T13:00:00,2026-08-31T17:00:00,2026-09-10T17:00:00,Closed,2,SYNTHETIC
+EC-00492,Synthetic engineering change 00492,Documentation,Critical,Summit,Supply Chain,2025-11-23T02:00:00,2025-11-29T02:00:00,2025-12-10T08:00:00,2025-12-23T08:00:00,Closed,4,SYNTHETIC
+EC-00493,Synthetic engineering change 00493,Documentation,Medium,Orion,Configuration Management,2025-12-02T04:00:00,2025-12-09T04:00:00,,,In Review,2,SYNTHETIC
+EC-00494,Synthetic engineering change 00494,Supplier Substitution,Low,Summit,Supply Chain,2026-01-07T04:00:00,2026-01-13T04:00:00,2026-01-21T00:00:00,2026-01-30T00:00:00,Closed,2,SYNTHETIC
+EC-00495,Synthetic engineering change 00495,Process Improvement,High,Summit,Program Management,2026-03-17T14:00:00,2026-03-23T14:00:00,2026-04-07T23:00:00,2026-04-13T23:00:00,Closed,2,SYNTHETIC
+EC-00496,Synthetic engineering change 00496,Compliance Update,Medium,Summit,Quality,2025-10-05T14:00:00,2025-10-10T14:00:00,2025-11-10T20:00:00,2025-11-15T20:00:00,Closed,4,SYNTHETIC
+EC-00497,Synthetic engineering change 00497,Process Improvement,High,Atlas,Quality,2025-11-24T13:00:00,2025-11-27T13:00:00,2025-12-27T12:00:00,2026-01-09T12:00:00,Closed,3,SYNTHETIC
+EC-00498,Synthetic engineering change 00498,Compliance Update,High,Atlas,Design Engineering,2026-04-30T04:00:00,2026-05-04T04:00:00,2026-05-14T01:00:00,,Approved,2,SYNTHETIC
+EC-00499,Synthetic engineering change 00499,Design Revision,High,Orion,Configuration Management,2025-10-16T23:00:00,2025-10-18T23:00:00,2025-11-09T02:00:00,2025-11-25T02:00:00,Closed,2,SYNTHETIC
+EC-00500,Synthetic engineering change 00500,Design Revision,Medium,Atlas,Supply Chain,2026-09-19T07:00:00,2026-09-24T07:00:00,2026-10-10T11:00:00,2026-10-14T11:00:00,Closed,2,SYNTHETIC
+EC-00501,Synthetic engineering change 00501,Supplier Substitution,High,Summit,Configuration Management,2025-10-15T02:00:00,2025-10-18T02:00:00,,,In Review,3,SYNTHETIC
+EC-00502,Synthetic engineering change 00502,Compliance Update,High,Summit,Configuration Management,2026-10-27T04:00:00,2026-11-01T04:00:00,2026-11-13T19:00:00,2026-11-19T19:00:00,Closed,2,SYNTHETIC
+EC-00503,Synthetic engineering change 00503,Design Revision,Medium,Atlas,Program Management,2026-03-08T23:00:00,2026-03-11T23:00:00,2026-04-03T14:00:00,2026-04-05T14:00:00,Closed,2,SYNTHETIC
+EC-00504,Synthetic engineering change 00504,Compliance Update,Medium,Summit,Design Engineering,2025-12-17T13:00:00,2025-12-22T13:00:00,2026-01-29T06:00:00,2026-02-10T06:00:00,Closed,4,SYNTHETIC
+EC-00505,Synthetic engineering change 00505,Supplier Substitution,Medium,Atlas,Quality,2026-06-07T17:00:00,2026-06-13T17:00:00,2026-07-06T21:00:00,2026-07-16T21:00:00,Closed,4,SYNTHETIC
+EC-00506,Synthetic engineering change 00506,Compliance Update,Medium,Orion,Configuration Management,2026-07-25T14:00:00,2026-07-27T14:00:00,,,In Review,4,SYNTHETIC
+EC-00507,Synthetic engineering change 00507,Compliance Update,High,Atlas,Supply Chain,2026-08-17T17:00:00,2026-08-22T17:00:00,2026-08-29T23:00:00,,Approved,2,SYNTHETIC
+EC-00508,Synthetic engineering change 00508,Compliance Update,High,Summit,Program Management,2026-05-27T09:00:00,2026-05-31T09:00:00,2026-06-15T04:00:00,2026-06-22T04:00:00,Closed,2,SYNTHETIC
+EC-00509,Synthetic engineering change 00509,Design Revision,High,Atlas,Configuration Management,2026-02-16T01:00:00,2026-02-24T01:00:00,2026-03-09T02:00:00,,Approved,3,SYNTHETIC
+EC-00510,Synthetic engineering change 00510,Process Improvement,High,Atlas,Manufacturing,2026-07-27T09:00:00,2026-07-30T09:00:00,,,Rejected,3,SYNTHETIC
+EC-00511,Synthetic engineering change 00511,Process Improvement,Medium,Orion,Quality,2026-08-30T14:00:00,2026-09-07T14:00:00,,,Rejected,3,SYNTHETIC
+EC-00512,Synthetic engineering change 00512,Process Improvement,High,Orion,Quality,2026-02-26T08:00:00,2026-02-28T08:00:00,,,In Review,2,SYNTHETIC
+EC-00513,Synthetic engineering change 00513,Supplier Substitution,Medium,Orion,Design Engineering,2026-09-17T05:00:00,2026-09-17T05:00:00,2026-10-02T20:00:00,2026-10-12T20:00:00,Closed,2,SYNTHETIC
+EC-00514,Synthetic engineering change 00514,Supplier Substitution,High,Orion,Manufacturing,2026-03-17T13:00:00,2026-03-21T13:00:00,2026-04-22T04:00:00,2026-05-02T04:00:00,Closed,4,SYNTHETIC
+EC-00515,Synthetic engineering change 00515,Design Revision,Medium,Orion,Supply Chain,2025-10-22T03:00:00,2025-10-25T03:00:00,,,In Review,4,SYNTHETIC
+EC-00516,Synthetic engineering change 00516,Documentation,Medium,Atlas,Quality,2025-10-12T09:00:00,2025-10-17T09:00:00,,,In Review,3,SYNTHETIC
+EC-00517,Synthetic engineering change 00517,Compliance Update,High,Atlas,Manufacturing,2026-01-02T04:00:00,2026-01-05T04:00:00,2026-01-21T14:00:00,,Approved,3,SYNTHETIC
+EC-00518,Synthetic engineering change 00518,Design Revision,Medium,Atlas,Program Management,2026-10-14T10:00:00,2026-10-14T10:00:00,2026-10-31T18:00:00,2026-11-04T18:00:00,Closed,3,SYNTHETIC
+EC-00519,Synthetic engineering change 00519,Process Improvement,High,Summit,Quality,2026-02-26T23:00:00,2026-02-27T23:00:00,2026-03-24T22:00:00,2026-03-30T22:00:00,Closed,4,SYNTHETIC
+EC-00520,Synthetic engineering change 00520,Process Improvement,Low,Summit,Supply Chain,2026-05-02T08:00:00,2026-05-07T08:00:00,2026-05-19T19:00:00,,Approved,3,SYNTHETIC
+EC-00521,Synthetic engineering change 00521,Design Revision,Critical,Summit,Quality,2026-10-09T16:00:00,2026-10-12T16:00:00,2026-10-28T23:00:00,2026-11-07T23:00:00,Closed,4,SYNTHETIC
+EC-00522,Synthetic engineering change 00522,Supplier Substitution,Medium,Summit,Quality,2025-11-03T17:00:00,2025-11-06T17:00:00,2025-11-24T08:00:00,2025-11-25T08:00:00,Closed,4,SYNTHETIC
+EC-00523,Synthetic engineering change 00523,Process Improvement,High,Summit,Configuration Management,2026-02-13T06:00:00,2026-02-19T06:00:00,2026-04-02T17:00:00,2026-04-15T17:00:00,Closed,4,SYNTHETIC
+EC-00524,Synthetic engineering change 00524,Compliance Update,High,Summit,Design Engineering,2026-03-17T13:00:00,2026-03-24T13:00:00,2026-04-18T07:00:00,2026-04-22T07:00:00,Closed,4,SYNTHETIC
+EC-00525,Synthetic engineering change 00525,Documentation,Low,Summit,Supply Chain,2026-08-01T05:00:00,2026-08-07T05:00:00,2026-08-22T06:00:00,2026-09-03T06:00:00,Closed,3,SYNTHETIC
+EC-00526,Synthetic engineering change 00526,Compliance Update,Medium,Summit,Design Engineering,2026-02-09T14:00:00,2026-02-09T14:00:00,2026-03-01T13:00:00,2026-03-16T13:00:00,Closed,3,SYNTHETIC
+EC-00527,Synthetic engineering change 00527,Design Revision,Medium,Orion,Quality,2025-10-28T09:00:00,2025-11-03T09:00:00,2025-12-07T18:00:00,2025-12-10T18:00:00,Closed,4,SYNTHETIC
+EC-00528,Synthetic engineering change 00528,Documentation,Medium,Atlas,Quality,2026-06-07T10:00:00,2026-06-14T10:00:00,2026-07-04T17:00:00,2026-07-17T17:00:00,Closed,2,SYNTHETIC
+EC-00529,Synthetic engineering change 00529,Supplier Substitution,Medium,Atlas,Design Engineering,2025-11-07T06:00:00,2025-11-12T06:00:00,,,In Review,3,SYNTHETIC
+EC-00530,Synthetic engineering change 00530,Supplier Substitution,Medium,Summit,Design Engineering,2026-05-02T14:00:00,2026-05-03T14:00:00,2026-06-05T19:00:00,2026-06-15T19:00:00,Closed,4,SYNTHETIC
+EC-00531,Synthetic engineering change 00531,Supplier Substitution,Medium,Summit,Manufacturing,2026-02-15T06:00:00,2026-02-22T06:00:00,2026-04-03T18:00:00,2026-04-07T18:00:00,Closed,4,SYNTHETIC
+EC-00532,Synthetic engineering change 00532,Process Improvement,High,Summit,Quality,2026-08-20T09:00:00,2026-08-24T09:00:00,2026-09-13T03:00:00,,Approved,4,SYNTHETIC
+EC-00533,Synthetic engineering change 00533,Supplier Substitution,High,Orion,Manufacturing,2026-06-01T05:00:00,2026-06-06T05:00:00,2026-06-28T07:00:00,2026-07-02T07:00:00,Closed,4,SYNTHETIC
+EC-00534,Synthetic engineering change 00534,Design Revision,Low,Atlas,Manufacturing,2026-01-30T11:00:00,2026-01-31T11:00:00,2026-03-09T22:00:00,,Approved,4,SYNTHETIC
+EC-00535,Synthetic engineering change 00535,Compliance Update,Low,Atlas,Quality,2025-11-14T17:00:00,2025-11-14T17:00:00,2025-12-05T01:00:00,2025-12-18T01:00:00,Closed,2,SYNTHETIC
+EC-00536,Synthetic engineering change 00536,Documentation,High,Atlas,Supply Chain,2026-10-11T03:00:00,2026-10-11T03:00:00,2026-10-31T12:00:00,2026-11-07T12:00:00,Closed,3,SYNTHETIC
+EC-00537,Synthetic engineering change 00537,Design Revision,Medium,Atlas,Design Engineering,2026-09-22T04:00:00,2026-09-23T04:00:00,2026-10-17T10:00:00,2026-10-24T10:00:00,Closed,3,SYNTHETIC
+EC-00538,Synthetic engineering change 00538,Compliance Update,Medium,Atlas,Quality,2025-11-04T04:00:00,2025-11-05T04:00:00,2025-12-01T18:00:00,2025-12-15T18:00:00,Closed,3,SYNTHETIC
+EC-00539,Synthetic engineering change 00539,Documentation,Medium,Summit,Supply Chain,2026-03-11T06:00:00,2026-03-12T06:00:00,2026-03-27T18:00:00,2026-04-03T18:00:00,Closed,2,SYNTHETIC
+EC-00540,Synthetic engineering change 00540,Design Revision,Low,Orion,Manufacturing,2026-04-21T05:00:00,2026-04-26T05:00:00,,,Rejected,2,SYNTHETIC
+EC-00541,Synthetic engineering change 00541,Documentation,Critical,Summit,Program Management,2026-08-24T07:00:00,2026-08-26T07:00:00,2026-09-10T16:00:00,,Approved,4,SYNTHETIC
+EC-00542,Synthetic engineering change 00542,Process Improvement,Medium,Atlas,Configuration Management,2026-08-20T06:00:00,2026-08-28T06:00:00,,,In Review,2,SYNTHETIC
+EC-00543,Synthetic engineering change 00543,Supplier Substitution,Medium,Orion,Supply Chain,2026-03-18T16:00:00,2026-03-26T16:00:00,2026-04-08T04:00:00,2026-04-10T04:00:00,Closed,2,SYNTHETIC
+EC-00544,Synthetic engineering change 00544,Design Revision,Medium,Summit,Supply Chain,2026-08-15T04:00:00,2026-08-15T04:00:00,2026-09-15T09:00:00,2026-09-28T09:00:00,Closed,4,SYNTHETIC
+EC-00545,Synthetic engineering change 00545,Process Improvement,High,Orion,Configuration Management,2026-09-21T00:00:00,2026-09-23T00:00:00,2026-11-01T21:00:00,2026-11-09T21:00:00,Closed,4,SYNTHETIC
+EC-00546,Synthetic engineering change 00546,Process Improvement,Low,Orion,Supply Chain,2025-10-30T23:00:00,2025-11-07T23:00:00,2025-11-15T07:00:00,2025-11-16T07:00:00,Closed,2,SYNTHETIC
+EC-00547,Synthetic engineering change 00547,Design Revision,High,Atlas,Configuration Management,2026-10-02T08:00:00,2026-10-09T08:00:00,2026-10-20T14:00:00,2026-10-23T14:00:00,Closed,2,SYNTHETIC
+EC-00548,Synthetic engineering change 00548,Compliance Update,Medium,Atlas,Supply Chain,2025-12-07T12:00:00,2025-12-10T12:00:00,2025-12-18T07:00:00,2025-12-29T07:00:00,Closed,2,SYNTHETIC
+EC-00549,Synthetic engineering change 00549,Documentation,Low,Atlas,Design Engineering,2026-10-29T13:00:00,2026-11-01T13:00:00,2026-11-14T07:00:00,,Approved,3,SYNTHETIC
+EC-00550,Synthetic engineering change 00550,Process Improvement,High,Atlas,Manufacturing,2026-04-02T09:00:00,2026-04-02T09:00:00,2026-04-29T16:00:00,2026-05-10T16:00:00,Closed,4,SYNTHETIC
+EC-00551,Synthetic engineering change 00551,Documentation,Medium,Atlas,Manufacturing,2026-11-11T09:00:00,2026-11-13T09:00:00,2026-11-25T02:00:00,,Approved,2,SYNTHETIC
+EC-00552,Synthetic engineering change 00552,Design Revision,High,Summit,Supply Chain,2026-05-29T16:00:00,2026-06-01T16:00:00,2026-06-21T01:00:00,2026-06-22T01:00:00,Closed,3,SYNTHETIC
+EC-00553,Synthetic engineering change 00553,Design Revision,Medium,Orion,Manufacturing,2025-11-29T14:00:00,2025-12-06T14:00:00,2026-01-06T06:00:00,2026-01-09T06:00:00,Closed,4,SYNTHETIC
+EC-00554,Synthetic engineering change 00554,Documentation,Medium,Atlas,Quality,2026-06-08T00:00:00,2026-06-14T00:00:00,2026-06-30T07:00:00,,Approved,3,SYNTHETIC
+EC-00555,Synthetic engineering change 00555,Compliance Update,Low,Summit,Quality,2026-10-25T01:00:00,2026-10-29T01:00:00,2026-11-29T04:00:00,,Approved,4,SYNTHETIC
+EC-00556,Synthetic engineering change 00556,Supplier Substitution,Low,Atlas,Program Management,2026-10-17T23:00:00,2026-10-21T23:00:00,2026-11-08T11:00:00,2026-11-26T11:00:00,Closed,3,SYNTHETIC
+EC-00557,Synthetic engineering change 00557,Documentation,Medium,Orion,Quality,2026-09-16T08:00:00,2026-09-24T08:00:00,2026-10-13T07:00:00,2026-10-20T07:00:00,Closed,4,SYNTHETIC
+EC-00558,Synthetic engineering change 00558,Compliance Update,High,Orion,Program Management,2026-01-25T09:00:00,2026-01-27T09:00:00,2026-02-22T19:00:00,2026-03-09T19:00:00,Closed,4,SYNTHETIC
+EC-00559,Synthetic engineering change 00559,Documentation,Low,Atlas,Design Engineering,2026-04-03T13:00:00,2026-04-08T13:00:00,2026-05-10T12:00:00,,Approved,4,SYNTHETIC
+EC-00560,Synthetic engineering change 00560,Compliance Update,High,Atlas,Program Management,2026-08-08T02:00:00,2026-08-11T02:00:00,2026-08-26T00:00:00,2026-09-07T00:00:00,Closed,3,SYNTHETIC
+EC-00561,Synthetic engineering change 00561,Process Improvement,Medium,Atlas,Design Engineering,2026-08-23T14:00:00,2026-08-24T14:00:00,2026-09-05T10:00:00,2026-09-23T10:00:00,Closed,2,SYNTHETIC
+EC-00562,Synthetic engineering change 00562,Documentation,Low,Atlas,Supply Chain,2025-10-19T09:00:00,2025-10-24T09:00:00,2025-11-22T10:00:00,2025-12-02T10:00:00,Closed,4,SYNTHETIC
+EC-00563,Synthetic engineering change 00563,Supplier Substitution,Critical,Orion,Configuration Management,2026-09-06T10:00:00,2026-09-07T10:00:00,2026-09-26T16:00:00,2026-10-08T16:00:00,Closed,4,SYNTHETIC
+EC-00564,Synthetic engineering change 00564,Compliance Update,High,Summit,Configuration Management,2026-08-30T07:00:00,2026-08-31T07:00:00,2026-10-02T15:00:00,,Approved,4,SYNTHETIC
+EC-00565,Synthetic engineering change 00565,Supplier Substitution,Low,Atlas,Program Management,2026-03-22T13:00:00,2026-03-28T13:00:00,2026-04-21T21:00:00,2026-05-02T21:00:00,Closed,4,SYNTHETIC
+EC-00566,Synthetic engineering change 00566,Design Revision,High,Orion,Program Management,2026-09-15T07:00:00,2026-09-21T07:00:00,2026-10-08T20:00:00,2026-10-11T20:00:00,Closed,3,SYNTHETIC
+EC-00567,Synthetic engineering change 00567,Process Improvement,Low,Orion,Program Management,2026-04-02T17:00:00,2026-04-07T17:00:00,,,Rejected,2,SYNTHETIC
+EC-00568,Synthetic engineering change 00568,Process Improvement,Medium,Orion,Program Management,2025-11-06T06:00:00,2025-11-09T06:00:00,2025-11-27T19:00:00,2025-11-30T19:00:00,Closed,3,SYNTHETIC
+EC-00569,Synthetic engineering change 00569,Process Improvement,High,Summit,Manufacturing,2025-11-12T14:00:00,2025-11-15T14:00:00,2025-12-12T22:00:00,2025-12-22T22:00:00,Closed,4,SYNTHETIC
+EC-00570,Synthetic engineering change 00570,Documentation,High,Orion,Supply Chain,2026-03-27T00:00:00,2026-03-28T00:00:00,2026-04-23T23:00:00,2026-05-01T23:00:00,Closed,3,SYNTHETIC
+EC-00571,Synthetic engineering change 00571,Compliance Update,Medium,Summit,Manufacturing,2026-05-20T01:00:00,2026-05-26T01:00:00,2026-05-31T06:00:00,2026-06-15T06:00:00,Closed,2,SYNTHETIC
+EC-00572,Synthetic engineering change 00572,Supplier Substitution,Low,Orion,Configuration Management,2026-07-25T12:00:00,2026-08-01T12:00:00,,,In Review,3,SYNTHETIC
+EC-00573,Synthetic engineering change 00573,Design Revision,Medium,Orion,Quality,2026-09-02T03:00:00,2026-09-05T03:00:00,2026-10-12T20:00:00,2026-10-29T20:00:00,Closed,4,SYNTHETIC
+EC-00574,Synthetic engineering change 00574,Process Improvement,Medium,Orion,Program Management,2025-10-21T14:00:00,2025-10-22T14:00:00,2025-11-21T16:00:00,2025-11-30T16:00:00,Closed,2,SYNTHETIC
+EC-00575,Synthetic engineering change 00575,Process Improvement,Critical,Atlas,Design Engineering,2026-10-04T08:00:00,2026-10-12T08:00:00,,,Rejected,4,SYNTHETIC
+EC-00576,Synthetic engineering change 00576,Documentation,Medium,Summit,Design Engineering,2026-04-28T14:00:00,2026-04-28T14:00:00,2026-05-10T00:00:00,2026-05-23T00:00:00,Closed,2,SYNTHETIC
+EC-00577,Synthetic engineering change 00577,Compliance Update,Medium,Atlas,Configuration Management,2025-11-22T02:00:00,2025-11-24T02:00:00,,,Rejected,4,SYNTHETIC
+EC-00578,Synthetic engineering change 00578,Design Revision,Low,Orion,Manufacturing,2026-08-09T11:00:00,2026-08-09T11:00:00,2026-09-06T06:00:00,2026-09-17T06:00:00,Closed,3,SYNTHETIC
+EC-00579,Synthetic engineering change 00579,Compliance Update,Medium,Orion,Configuration Management,2026-03-13T13:00:00,2026-03-13T13:00:00,2026-04-25T22:00:00,2026-04-30T22:00:00,Closed,4,SYNTHETIC
+EC-00580,Synthetic engineering change 00580,Compliance Update,Medium,Summit,Manufacturing,2025-11-14T02:00:00,2025-11-20T02:00:00,2025-12-22T13:00:00,2026-01-06T13:00:00,Closed,4,SYNTHETIC
+EC-00581,Synthetic engineering change 00581,Compliance Update,Critical,Summit,Configuration Management,2026-07-20T12:00:00,2026-07-28T12:00:00,2026-08-19T05:00:00,2026-08-24T05:00:00,Closed,4,SYNTHETIC
+EC-00582,Synthetic engineering change 00582,Compliance Update,Medium,Orion,Manufacturing,2026-11-01T13:00:00,2026-11-07T13:00:00,,,In Review,3,SYNTHETIC
+EC-00583,Synthetic engineering change 00583,Process Improvement,Low,Orion,Program Management,2026-02-12T03:00:00,2026-02-16T03:00:00,2026-03-09T17:00:00,2026-03-11T17:00:00,Closed,3,SYNTHETIC
+EC-00584,Synthetic engineering change 00584,Compliance Update,High,Summit,Design Engineering,2026-06-23T08:00:00,2026-06-27T08:00:00,2026-07-11T16:00:00,2026-07-21T16:00:00,Closed,2,SYNTHETIC
+EC-00585,Synthetic engineering change 00585,Supplier Substitution,High,Atlas,Supply Chain,2025-12-06T07:00:00,2025-12-12T07:00:00,2025-12-27T12:00:00,2026-01-02T12:00:00,Closed,3,SYNTHETIC
+EC-00586,Synthetic engineering change 00586,Compliance Update,High,Orion,Program Management,2026-06-06T05:00:00,2026-06-11T05:00:00,,,Rejected,2,SYNTHETIC
+EC-00587,Synthetic engineering change 00587,Compliance Update,Medium,Orion,Design Engineering,2026-03-17T12:00:00,2026-03-19T12:00:00,2026-03-30T10:00:00,2026-04-09T10:00:00,Closed,2,SYNTHETIC
+EC-00588,Synthetic engineering change 00588,Compliance Update,Low,Atlas,Configuration Management,2025-11-09T08:00:00,2025-11-11T08:00:00,2025-12-08T14:00:00,2025-12-17T14:00:00,Closed,4,SYNTHETIC
+EC-00589,Synthetic engineering change 00589,Documentation,Medium,Orion,Supply Chain,2026-11-07T10:00:00,2026-11-10T10:00:00,2026-11-27T22:00:00,,Approved,2,SYNTHETIC
+EC-00590,Synthetic engineering change 00590,Supplier Substitution,Low,Orion,Manufacturing,2026-01-19T15:00:00,2026-01-20T15:00:00,2026-02-11T19:00:00,,Approved,4,SYNTHETIC
+EC-00591,Synthetic engineering change 00591,Design Revision,High,Summit,Supply Chain,2026-07-18T11:00:00,2026-07-26T11:00:00,,,In Review,2,SYNTHETIC
+EC-00592,Synthetic engineering change 00592,Documentation,Medium,Orion,Quality,2026-10-11T08:00:00,2026-10-18T08:00:00,2026-11-15T13:00:00,2026-11-20T13:00:00,Closed,3,SYNTHETIC
+EC-00593,Synthetic engineering change 00593,Compliance Update,Low,Orion,Manufacturing,2025-11-19T04:00:00,2025-11-20T04:00:00,2025-12-11T22:00:00,,Approved,4,SYNTHETIC
+EC-00594,Synthetic engineering change 00594,Supplier Substitution,High,Orion,Supply Chain,2026-07-30T09:00:00,2026-08-04T09:00:00,2026-08-25T10:00:00,2026-09-11T10:00:00,Closed,3,SYNTHETIC
+EC-00595,Synthetic engineering change 00595,Process Improvement,Critical,Atlas,Quality,2026-02-04T06:00:00,2026-02-08T06:00:00,2026-02-19T18:00:00,2026-03-08T18:00:00,Closed,4,SYNTHETIC
+EC-00596,Synthetic engineering change 00596,Process Improvement,Medium,Orion,Quality,2026-07-29T11:00:00,2026-08-03T11:00:00,2026-08-28T02:00:00,2026-09-11T02:00:00,Closed,4,SYNTHETIC
+EC-00597,Synthetic engineering change 00597,Compliance Update,Medium,Summit,Design Engineering,2026-08-28T04:00:00,2026-09-03T04:00:00,2026-09-26T02:00:00,2026-09-28T02:00:00,Closed,3,SYNTHETIC
+EC-00598,Synthetic engineering change 00598,Design Revision,Medium,Orion,Configuration Management,2026-06-27T03:00:00,2026-06-30T03:00:00,2026-07-10T22:00:00,2026-07-11T22:00:00,Closed,3,SYNTHETIC
+EC-00599,Synthetic engineering change 00599,Documentation,Medium,Orion,Quality,2026-08-25T04:00:00,2026-08-30T04:00:00,,,In Review,4,SYNTHETIC
+EC-00600,Synthetic engineering change 00600,Supplier Substitution,High,Orion,Configuration Management,2025-11-23T05:00:00,2025-11-28T05:00:00,,,Rejected,2,SYNTHETIC
+EC-00601,Synthetic engineering change 00601,Design Revision,Low,Summit,Configuration Management,2026-04-13T07:00:00,2026-04-21T07:00:00,2026-05-07T10:00:00,2026-05-11T10:00:00,Closed,3,SYNTHETIC
+EC-00602,Synthetic engineering change 00602,Documentation,Low,Atlas,Manufacturing,2026-08-21T04:00:00,2026-08-27T04:00:00,,,In Review,2,SYNTHETIC
+EC-00603,Synthetic engineering change 00603,Process Improvement,High,Atlas,Configuration Management,2025-12-13T01:00:00,2025-12-18T01:00:00,2026-01-14T18:00:00,2026-01-26T18:00:00,Closed,3,SYNTHETIC
+EC-00604,Synthetic engineering change 00604,Process Improvement,Low,Orion,Quality,2026-03-03T23:00:00,2026-03-11T23:00:00,2026-04-14T01:00:00,2026-04-16T01:00:00,Closed,4,SYNTHETIC
+EC-00605,Synthetic engineering change 00605,Design Revision,Medium,Summit,Program Management,2026-07-08T01:00:00,2026-07-15T01:00:00,2026-08-12T16:00:00,2026-08-30T16:00:00,Closed,3,SYNTHETIC
+EC-00606,Synthetic engineering change 00606,Supplier Substitution,High,Summit,Quality,2026-08-29T06:00:00,2026-09-01T06:00:00,2026-09-27T15:00:00,2026-10-07T15:00:00,Closed,3,SYNTHETIC
+EC-00607,Synthetic engineering change 00607,Design Revision,Critical,Atlas,Design Engineering,2026-01-25T07:00:00,2026-02-02T07:00:00,2026-02-21T08:00:00,2026-02-26T08:00:00,Closed,4,SYNTHETIC
+EC-00608,Synthetic engineering change 00608,Compliance Update,Medium,Summit,Design Engineering,2026-10-09T11:00:00,2026-10-09T11:00:00,2026-10-28T02:00:00,2026-10-31T02:00:00,Closed,2,SYNTHETIC
+EC-00609,Synthetic engineering change 00609,Documentation,Medium,Orion,Configuration Management,2026-10-27T00:00:00,2026-10-30T00:00:00,2026-11-10T22:00:00,2026-11-25T22:00:00,Closed,2,SYNTHETIC
+EC-00610,Synthetic engineering change 00610,Documentation,Medium,Summit,Quality,2026-01-21T10:00:00,2026-01-22T10:00:00,,,Rejected,3,SYNTHETIC
+EC-00611,Synthetic engineering change 00611,Supplier Substitution,Low,Orion,Program Management,2026-04-10T17:00:00,2026-04-17T17:00:00,2026-05-06T13:00:00,2026-05-09T13:00:00,Closed,3,SYNTHETIC
+EC-00612,Synthetic engineering change 00612,Design Revision,Medium,Summit,Supply Chain,2026-03-24T12:00:00,2026-03-31T12:00:00,2026-04-29T04:00:00,2026-05-02T04:00:00,Closed,4,SYNTHETIC
+EC-00613,Synthetic engineering change 00613,Compliance Update,Medium,Summit,Design Engineering,2026-10-01T05:00:00,2026-10-04T05:00:00,2026-10-23T11:00:00,2026-11-04T11:00:00,Closed,2,SYNTHETIC
+EC-00614,Synthetic engineering change 00614,Design Revision,Medium,Atlas,Manufacturing,2026-01-02T11:00:00,2026-01-05T11:00:00,2026-01-30T03:00:00,2026-02-06T03:00:00,Closed,4,SYNTHETIC
+EC-00615,Synthetic engineering change 00615,Supplier Substitution,High,Atlas,Design Engineering,2025-10-15T16:00:00,2025-10-18T16:00:00,2025-11-15T04:00:00,2025-11-22T04:00:00,Closed,4,SYNTHETIC
+EC-00616,Synthetic engineering change 00616,Process Improvement,Medium,Atlas,Quality,2026-06-06T09:00:00,2026-06-08T09:00:00,2026-06-13T05:00:00,2026-06-28T05:00:00,Closed,2,SYNTHETIC
+EC-00617,Synthetic engineering change 00617,Supplier Substitution,High,Summit,Manufacturing,2026-02-03T23:00:00,2026-02-06T23:00:00,2026-03-11T02:00:00,2026-03-22T02:00:00,Closed,4,SYNTHETIC
+EC-00618,Synthetic engineering change 00618,Documentation,High,Atlas,Supply Chain,2026-07-15T10:00:00,2026-07-20T10:00:00,2026-07-25T06:00:00,,Approved,2,SYNTHETIC
+EC-00619,Synthetic engineering change 00619,Documentation,Medium,Orion,Program Management,2026-02-21T11:00:00,2026-02-21T11:00:00,,,In Review,4,SYNTHETIC
+EC-00620,Synthetic engineering change 00620,Supplier Substitution,Medium,Summit,Supply Chain,2025-12-31T15:00:00,2026-01-06T15:00:00,2026-01-16T03:00:00,2026-01-31T03:00:00,Closed,2,SYNTHETIC
+EC-00621,Synthetic engineering change 00621,Supplier Substitution,High,Orion,Design Engineering,2026-05-15T00:00:00,2026-05-15T00:00:00,2026-05-31T13:00:00,2026-06-03T13:00:00,Closed,4,SYNTHETIC
+EC-00622,Synthetic engineering change 00622,Documentation,Medium,Orion,Design Engineering,2025-12-17T16:00:00,2025-12-23T16:00:00,,,Rejected,2,SYNTHETIC
+EC-00623,Synthetic engineering change 00623,Process Improvement,Medium,Summit,Quality,2026-09-15T01:00:00,2026-09-18T01:00:00,2026-10-09T19:00:00,2026-10-17T19:00:00,Closed,4,SYNTHETIC
+EC-00624,Synthetic engineering change 00624,Supplier Substitution,High,Orion,Program Management,2026-03-04T12:00:00,2026-03-05T12:00:00,2026-04-03T00:00:00,2026-04-17T00:00:00,Closed,4,SYNTHETIC
+EC-00625,Synthetic engineering change 00625,Design Revision,High,Orion,Manufacturing,2026-08-16T05:00:00,2026-08-24T05:00:00,2026-09-09T18:00:00,2026-09-23T18:00:00,Closed,3,SYNTHETIC
+EC-00626,Synthetic engineering change 00626,Compliance Update,High,Summit,Program Management,2026-09-10T00:00:00,2026-09-11T00:00:00,,,In Review,3,SYNTHETIC
+EC-00627,Synthetic engineering change 00627,Design Revision,Medium,Summit,Supply Chain,2026-02-04T17:00:00,2026-02-05T17:00:00,2026-02-25T06:00:00,2026-03-08T06:00:00,Closed,4,SYNTHETIC
+EC-00628,Synthetic engineering change 00628,Compliance Update,Low,Summit,Configuration Management,2026-06-23T07:00:00,2026-06-30T07:00:00,2026-07-16T17:00:00,2026-07-22T17:00:00,Closed,3,SYNTHETIC
+EC-00629,Synthetic engineering change 00629,Process Improvement,High,Atlas,Design Engineering,2026-05-16T23:00:00,2026-05-23T23:00:00,2026-06-17T18:00:00,2026-06-29T18:00:00,Closed,4,SYNTHETIC
+EC-00630,Synthetic engineering change 00630,Process Improvement,High,Atlas,Supply Chain,2026-10-11T00:00:00,2026-10-15T00:00:00,,,In Review,4,SYNTHETIC
+EC-00631,Synthetic engineering change 00631,Documentation,High,Orion,Program Management,2026-10-29T08:00:00,2026-11-03T08:00:00,2026-11-12T01:00:00,2026-11-22T01:00:00,Closed,2,SYNTHETIC
+EC-00632,Synthetic engineering change 00632,Supplier Substitution,Critical,Atlas,Configuration Management,2026-04-11T12:00:00,2026-04-18T12:00:00,2026-05-06T02:00:00,2026-05-14T02:00:00,Closed,4,SYNTHETIC
+EC-00633,Synthetic engineering change 00633,Supplier Substitution,Low,Orion,Supply Chain,2025-11-09T10:00:00,2025-11-16T10:00:00,2025-12-13T07:00:00,2025-12-26T07:00:00,Closed,3,SYNTHETIC
+EC-00634,Synthetic engineering change 00634,Process Improvement,Low,Orion,Supply Chain,2026-01-06T10:00:00,2026-01-14T10:00:00,2026-01-25T09:00:00,2026-02-07T09:00:00,Closed,2,SYNTHETIC
+EC-00635,Synthetic engineering change 00635,Design Revision,Low,Orion,Program Management,2026-08-18T11:00:00,2026-08-19T11:00:00,,,Rejected,4,SYNTHETIC
+EC-00636,Synthetic engineering change 00636,Documentation,Medium,Atlas,Design Engineering,2026-02-18T08:00:00,2026-02-20T08:00:00,2026-02-28T08:00:00,2026-03-02T08:00:00,Closed,2,SYNTHETIC
+EC-00637,Synthetic engineering change 00637,Supplier Substitution,Critical,Orion,Quality,2026-06-23T16:00:00,2026-06-25T16:00:00,,,Rejected,4,SYNTHETIC
+EC-00638,Synthetic engineering change 00638,Supplier Substitution,Medium,Atlas,Configuration Management,2026-02-08T05:00:00,2026-02-16T05:00:00,2026-04-04T14:00:00,2026-04-06T14:00:00,Closed,4,SYNTHETIC
+EC-00639,Synthetic engineering change 00639,Documentation,Low,Summit,Manufacturing,2025-11-23T02:00:00,2025-11-25T02:00:00,2025-12-25T06:00:00,2025-12-27T06:00:00,Closed,3,SYNTHETIC
+EC-00640,Synthetic engineering change 00640,Compliance Update,Low,Orion,Design Engineering,2026-03-01T12:00:00,2026-03-07T12:00:00,2026-03-16T20:00:00,2026-03-23T20:00:00,Closed,2,SYNTHETIC
+EC-00641,Synthetic engineering change 00641,Supplier Substitution,Low,Orion,Supply Chain,2026-01-30T05:00:00,2026-02-01T05:00:00,2026-02-21T13:00:00,2026-03-08T13:00:00,Closed,3,SYNTHETIC
+EC-00642,Synthetic engineering change 00642,Process Improvement,Medium,Summit,Design Engineering,2026-06-13T03:00:00,2026-06-19T03:00:00,2026-07-22T08:00:00,2026-07-30T08:00:00,Closed,4,SYNTHETIC
+EC-00643,Synthetic engineering change 00643,Documentation,Medium,Orion,Program Management,2026-09-17T05:00:00,2026-09-20T05:00:00,2026-10-01T22:00:00,2026-10-06T22:00:00,Closed,2,SYNTHETIC
+EC-00644,Synthetic engineering change 00644,Compliance Update,Low,Orion,Program Management,2026-02-01T04:00:00,2026-02-02T04:00:00,2026-02-22T20:00:00,2026-03-03T20:00:00,Closed,3,SYNTHETIC
+EC-00645,Synthetic engineering change 00645,Process Improvement,High,Atlas,Design Engineering,2026-05-17T06:00:00,2026-05-25T06:00:00,2026-06-10T13:00:00,2026-06-26T13:00:00,Closed,4,SYNTHETIC
+EC-00646,Synthetic engineering change 00646,Documentation,Medium,Atlas,Manufacturing,2026-02-21T16:00:00,2026-02-25T16:00:00,2026-03-12T20:00:00,2026-03-24T20:00:00,Closed,2,SYNTHETIC
+EC-00647,Synthetic engineering change 00647,Process Improvement,Medium,Orion,Program Management,2026-03-11T05:00:00,2026-03-16T05:00:00,2026-04-15T16:00:00,2026-04-23T16:00:00,Closed,3,SYNTHETIC
+EC-00648,Synthetic engineering change 00648,Documentation,Medium,Atlas,Configuration Management,2026-03-24T08:00:00,2026-03-31T08:00:00,2026-04-15T00:00:00,2026-04-25T00:00:00,Closed,2,SYNTHETIC
+EC-00649,Synthetic engineering change 00649,Supplier Substitution,High,Orion,Manufacturing,2026-04-10T02:00:00,2026-04-18T02:00:00,,,Rejected,2,SYNTHETIC
+EC-00650,Synthetic engineering change 00650,Documentation,High,Summit,Manufacturing,2026-09-06T08:00:00,2026-09-11T08:00:00,,,Rejected,2,SYNTHETIC

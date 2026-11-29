@@ -1,0 +1,80 @@
+-- Engineering Change Analytics | Power BI measures
+-- Model tables: Changes, Approvals, Actions; see MODEL_SETUP.md.
+-- A fixed reporting cutoff makes this reproducible when the dataset is opened later.
+-- To make the report current, replace DATE(2026,11,29) with TODAY().
+
+As Of Date = DATE(2026, 11, 29)
+
+Submitted Changes =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(DISTINCTCOUNT(Changes[change_id]), Changes[submitted_at] < Cutoff)
+
+Closed Changes =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(DISTINCTCOUNT(Changes[change_id]),
+    NOT ISBLANK(Changes[closed_at]), Changes[closed_at] < Cutoff,
+    Changes[submitted_at] < Cutoff)
+
+Closure Rate = DIVIDE([Closed Changes], [Submitted Changes], 0)
+
+Approved Changes =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(DISTINCTCOUNT(Changes[change_id]),
+    NOT ISBLANK(Changes[approved_at]), Changes[approved_at] < Cutoff,
+    Changes[submitted_at] < Cutoff)
+
+Average Approval Cycle (Days) =
+VAR Cutoff = [As Of Date] + 1
+RETURN AVERAGEX(
+    FILTER(Changes, NOT ISBLANK(Changes[approved_at]) &&
+        Changes[approved_at] < Cutoff && Changes[submitted_at] < Cutoff),
+    DIVIDE(DATEDIFF(Changes[submitted_at], Changes[approved_at], HOUR), 24.0))
+
+Average End-to-End Cycle (Days) =
+VAR Cutoff = [As Of Date] + 1
+RETURN AVERAGEX(
+    FILTER(Changes, NOT ISBLANK(Changes[closed_at]) &&
+        Changes[closed_at] < Cutoff && Changes[submitted_at] < Cutoff),
+    DIVIDE(DATEDIFF(Changes[submitted_at], Changes[closed_at], HOUR), 24.0))
+
+Open Actions =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(COUNTROWS(Actions),
+    FILTER(Actions, Actions[opened_at] < Cutoff &&
+        (ISBLANK(Actions[completed_at]) || Actions[completed_at] >= Cutoff)))
+
+Overdue Actions =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(COUNTROWS(Actions),
+    FILTER(Actions, Actions[opened_at] < Cutoff && Actions[due_at] < [As Of Date] &&
+       (ISBLANK(Actions[completed_at]) || Actions[completed_at] >= Cutoff)))
+
+Overdue Action Rate = DIVIDE([Overdue Actions], [Open Actions], 0)
+
+Pending Approvals =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(COUNTROWS(Approvals),
+    FILTER(Approvals, Approvals[assigned_at] < Cutoff &&
+      (ISBLANK(Approvals[decided_at]) || Approvals[decided_at] >= Cutoff)))
+
+Average Department Review (Days) =
+VAR Cutoff = [As Of Date] + 1
+RETURN AVERAGEX(
+    FILTER(Approvals, Approvals[decision] = "Approved" &&
+       NOT ISBLANK(Approvals[decided_at]) && Approvals[decided_at] < Cutoff),
+    DIVIDE(DATEDIFF(Approvals[assigned_at], Approvals[decided_at], HOUR), 24.0))
+
+Late Approved Reviews =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(COUNTROWS(Approvals),
+   FILTER(Approvals, Approvals[decision] = "Approved" &&
+       Approvals[decided_at] < Cutoff && Approvals[decided_at] > Approvals[due_at]))
+
+Completed Actions =
+VAR Cutoff = [As Of Date] + 1
+RETURN CALCULATE(COUNTROWS(Actions),
+   FILTER(Actions, NOT ISBLANK(Actions[completed_at]) && Actions[completed_at] < Cutoff))
+
+-- Optional calendar table for monthly cohort trends. Mark as date table.
+-- Calendar = CALENDAR(DATE(2025,1,1),DATE(2026,11,29))
+-- YearMonth = FORMAT('Calendar'[Date], "yyyy-MM")

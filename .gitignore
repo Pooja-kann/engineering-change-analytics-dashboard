@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Power BI files
+*.pbix
+
+# Include completed portfolio report
+!powerbi/Engineering_Change_Analytics.pbix
